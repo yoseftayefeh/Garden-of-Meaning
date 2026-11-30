@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نقشهٔ دانش | باغ معنا</title>
+<meta name="description" content="نقشهٔ تعاملی پیوند میان ۴۷ سازوکار دفاعی، ۱۶ نظریه‌پرداز روان‌کاوی و ۷ منبع ادبی — پیوندهای نظری و خوانش‌های تفسیری (سطح B) در یک نگاه.">
+<link rel="canonical" href="https://yoseftayefeh.github.io/Garden-of-Meaning/knowledge-map.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="باغ معنا">
+<meta property="og:title" content="نقشهٔ دانش | باغ معنا">
+<meta property="og:description" content="گراف تعاملی: سازوکارهای دفاعی ↔ نظریه‌پردازان ↔ شعر فارسی.">
+<meta property="og:url" content="https://yoseftayefeh.github.io/Garden-of-Meaning/knowledge-map.html">
+<meta property="og:image" content="https://yoseftayefeh.github.io/Garden-of-Meaning/og-image.png">
+<meta property="og:locale" content="fa_IR">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<style>
+@font-face{font-family:"Vazirmatn";src:url("fonts/vazirmatn.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Estedad";src:url("fonts/estedad.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Noto Naskh Arabic";src:url("fonts/notonaskh.ttf") format("truetype");font-weight:400 700;font-display:swap}
+:root{--forest:#263F35;--deep:#1B2F27;--cream:#E8E0CD;--card:#FFFDF4;--earth:#A87952;--sage:#A6AD8B;--rose:#B9A0A0;--gold:#D5AE62;--gold-deep:#8A6522;--ink:#232E26;--muted:#5A665C;--line:#D8CFB8;--mature:#2E5D43;--neurotic:#8A6522;--immature:#A63F1F;--narcissistic:#3A5B86;--steel:#3A5B86}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Vazirmatn","Estedad",Tahoma,system-ui,sans-serif;line-height:1.9}
+.wrap{max-width:1440px;margin:0 auto;padding:0 16px}
+header{background:var(--forest);color:#EDE6D3;position:sticky;top:0;z-index:60;box-shadow:0 2px 14px rgba(0,0,0,.28)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-family:"Estedad";font-weight:800;font-size:19px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#DCE4D6;text-decoration:none;font-size:13px;padding:8px 13px;border-radius:999px;border:1px solid transparent;transition:.2s}
+nav a:hover,nav a[aria-current="page"]{background:#31493e;border-color:#D5AE6255;color:#F4EDDA}
+.hero{background:var(--forest);color:#EDE6D3;padding:26px 0 22px;border-bottom:3px solid var(--gold)}
+.eyebrow{color:var(--gold);font-size:11.5px;font-weight:700;margin:0 0 6px}
+h1{font-family:"Estedad";font-size:clamp(1.35rem,3.4vw,2rem);margin:0 0 8px;line-height:1.55}
+.lead{color:#C8D2BE;margin:0;max-width:76ch;font-size:.94rem}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.stat{background:#31493e;border:1px solid #D5AE6244;color:#EDE6D3;border-radius:999px;padding:4px 13px;font-size:.78rem}
+.stat b{color:var(--gold)}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:14px 0}
+.search{flex:1 1 240px;min-width:200px;position:relative}
+.search input{width:100%;height:46px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);padding:0 44px 0 16px;font-family:inherit;font-size:.95rem;color:var(--ink)}
+.search input:focus{outline:3px solid var(--gold);border-color:var(--gold)}
+.search svg{position:absolute;right:15px;top:13px;opacity:.55}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 15px;font-family:inherit;font-size:.85rem;cursor:pointer;transition:.18s;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--forest);color:#F4EDDA;border-color:var(--forest)}
+.chip .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-left:6px;vertical-align:-1px}
+.toggle{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 15px;font-size:.85rem;cursor:pointer;user-select:none}
+.toggle input{accent-color:var(--forest);width:17px;height:17px}
+.layout{display:grid;grid-template-columns:1fr 340px;gap:16px;padding-bottom:40px;align-items:start}
+@media (max-width:1080px){.layout{grid-template-columns:1fr}}
+.canvas{position:relative;background:var(--deep);border-radius:20px;overflow:hidden;border:1px solid #0d1f16;height:clamp(500px,78vh,820px);align-self:start;box-shadow:0 18px 44px -22px rgba(0,0,0,.55)}
+svg#graph{display:block;width:100%;height:100%;min-height:480px;touch-action:none;cursor:grab}
+svg#graph:active{cursor:grabbing}
+.zoombar{position:absolute;left:12px;bottom:12px;display:flex;gap:6px;z-index:5}
+.zoombar button{width:40px;height:40px;border-radius:12px;border:1px solid #D5AE6266;background:#1d3028cc;color:#EDE6D3;font-size:1.15rem;cursor:pointer;backdrop-filter:blur(4px)}
+.zoombar button:hover{background:#2a4234}
+.legend{position:absolute;left:12px;bottom:64px;right:auto;background:#1d3028d9;border:1px solid #D5AE6233;border-radius:14px;padding:10px 14px;font-size:.72rem;color:#C8D2BE;z-index:5;backdrop-filter:blur(4px);max-width:230px}
+.legend div{display:flex;align-items:center;gap:8px;margin:3px 0}
+.lg{width:13px;height:13px;border-radius:50%;flex:0 0 auto}
+.panel{display:flex;flex-direction:column;gap:14px;min-width:0}
+.card{background:var(--card);border:1px solid #E4DCCB;border-radius:18px;padding:16px 18px;box-shadow:0 10px 30px -22px rgba(38,63,53,.55)}
+.list{max-height:560px;overflow:auto}
+.tier-name{font-family:"Estedad";font-size:.78rem;color:var(--muted);margin:12px 0 6px;display:flex;align-items:center;gap:8px}
+.item{display:block;width:100%;text-align:right;background:transparent;border:1px solid transparent;border-radius:12px;padding:7px 10px;font-family:inherit;font-size:.88rem;color:var(--ink);cursor:pointer;transition:.15s}
+.item:hover{background:#EDE7D2}
+.item[aria-current="true"]{background:#E4EFE4;border-color:var(--mature);font-weight:700}
+.item small{display:block;color:var(--muted);font-size:.68rem}
+#detail h2{font-family:"Estedad";font-size:1.05rem;margin:0 0 2px;color:var(--forest)}
+#detail .en{color:var(--muted);font-size:.8rem;direction:ltr;text-align:right}
+.lvl{display:inline-block;border-radius:999px;padding:2px 12px;font-size:.72rem;font-weight:800;margin:8px 0;color:#fff}
+.lvl-mature{background:var(--mature)}.lvl-neurotic{background:var(--neurotic)}.lvl-immature{background:var(--immature)}.lvl-narcissistic{background:var(--narcissistic)}.lvl-other{background:var(--earth)}
+.kv{font-size:.82rem;color:var(--ink-soft,#414F45);margin:6px 0}
+.kv b{color:var(--forest)}
+.def{font-size:.9rem;margin:10px 0}
+.sig{background:#F3E9D2;border-right:4px solid var(--gold);border-radius:10px;padding:9px 12px;font-size:.83rem;margin:8px 0}
+.vblock{font-family:"Noto Naskh Arabic","Vazirmatn";background:#223328;color:#EDE6D3;border-radius:12px;padding:14px 16px;font-size:.95rem;margin:10px 0}
+.vblock small{display:block;font-family:"Vazirmatn";color:#A6AD8B;font-size:.68rem;margin-top:8px}
+.tagB{display:inline-block;background:#8A6522;color:#FFF8E2;border-radius:6px;font-size:.68rem;padding:1px 8px;margin-right:6px;font-weight:800}
+.rel{font-size:.85rem;margin:10px 0 0;padding:0;list-style:none}
+.rel li{border-top:1px dashed var(--line);padding:7px 2px}
+.rel a{color:var(--gold-deep);text-decoration:none;font-weight:700}
+.rel a:hover{text-decoration:underline}
+.hint{color:var(--muted);font-size:.78rem}
+.disclaimer{background:#F6EFE2;border:1px dashed var(--earth);border-radius:14px;padding:12px 16px;font-size:.83rem;margin:0 0 16px;color:#4A4030}
+footer{background:var(--deep);color:#B9C6B4;padding:26px 0;font-size:.85rem}
+footer a{color:var(--gold);text-decoration:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:720px){.legend{display:none}}
+@media print{header,footer,.toolbar,.zoombar,.legend,.list{display:none!important}.canvas{background:#fff;border:1px solid #ccc}#detail{border:1px solid #ccc}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <svg width="34" height="34" viewBox="0 0 72 72" fill="none" aria-hidden="true"><path d="M36 6C52 18 62 34 62 46a26 26 0 0 1-52 0C10 34 20 18 36 6Z" fill="#2E5D43" stroke="#D5AE62" stroke-width="3" stroke-linejoin="round"/><path d="M36 16v42M36 40c-8-2-13-8-14-16M36 48c8-2 13-8 14-16" stroke="#D5AE62" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+      باغ معنا
+    </a>
+    <nav aria-label="ناوبری اصلی">
+      <a href="index.html">خانه</a>
+      <a href="knowledge-map.html" aria-current="page">نقشهٔ دانش</a>
+      <a href="methodology.html">روش‌شناسی</a>
+      <a href="index.html#sources">منابع</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">نقشهٔ ارتباطات — باغ معنا</p>
+    <h1>نقشهٔ دانش: از ریشه‌های ذهن تا شکوفایی معنا</h1>
+    <p class="lead">پیوند میان ۴۷ سازوکار دفاعی، نظریه‌پردازان روان‌کاوی و شعر فارسی. روی هر نقطه بزنید؛ در فهرست جست‌وجو کنید؛ فیلتر سطح را بزنید؛ چرخ اسکرول برای بزرگ‌نمایی و کشیدن برای جابه‌جایی.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<div class="wrap" style="padding-top:14px">
+  <p class="disclaimer">⚠️ پیوندهای «شعر ↔ دفاع» <strong>خوانش تفسیری (سطح B)</strong> هستند — راهی برای دیدنِ ممکن، نه حقیقت قطعی متن و نه تشخیص بالینیِ سراینده. پیوندهای «نظریه‌پرداز ↔ دفاع» الهام تاریخی یا منبع تعریف مفهوم را نشان می‌دهند. <a href="methodology.html" style="color:var(--gold-deep);font-weight:700">روش‌شناسی و سطوح A/B/C ←</a></p>
+
+  <div class="toolbar" role="toolbar" aria-label="ابزارهای نقشه">
+    <label class="search">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+      <input id="q" type="text" placeholder="جست‌وجو در گره‌ها و دفاع‌ها… (مثلاً فرافکنی / repression)" aria-label="جست‌وجوی گره‌ها">
+    </label>
+    <button class="chip" data-tier="all" aria-pressed="true">همه</button>
+    <button class="chip" data-tier="mature" aria-pressed="false"><span class="dot" style="background:#2E5D43"></span>بالغ</button>
+    <button class="chip" data-tier="neurotic" aria-pressed="false"><span class="dot" style="background:#8A6522"></span>روان‌رنجورانه</button>
+    <button class="chip" data-tier="immature" aria-pressed="false"><span class="dot" style="background:#A63F1F"></span>نابالغ</button>
+    <button class="chip" data-tier="narcissistic" aria-pressed="false"><span class="dot" style="background:#3A5B86"></span>آغازین</button>
+    <label class="toggle"><input type="checkbox" id="relInterpretive" checked> پیوندهای تفسیری (B)</label>
+    <label class="toggle"><input type="checkbox" id="relTheoretical"> پیوندهای نظری</label>
+  </div>
+
+  <div class="layout">
+    <div class="canvas" aria-label="بوم گراف تعاملی">
+      <svg id="graph" role="application" aria-label="نقشهٔ دانش — چرخ برای بزرگ‌نمایی، کشیدن برای جابه‌جایی، کلیک روی نقطه‌ها برای جزئیات"></svg>
+      <div class="legend" aria-hidden="true">
+        <div><span class="lg" style="background:#2E5D43"></span>دفاع بالغ</div>
+        <div><span class="lg" style="background:#8A6522"></span>روان‌رنجورانه</div>
+        <div><span class="lg" style="background:#A63F1F"></span>نابالغ</div>
+        <div><span class="lg" style="background:#3A5B86"></span>آغازین</div>
+        <div><span class="lg" style="background:#D5AE62"></span>منبع ادبی</div>
+        <div><span class="lg" style="background:#A6AD8B"></span>نظریه‌پرداز</div>
+        <div style="border-top:1px dashed #D5AE6255;padding-top:6px;margin-top:6px"><svg width="34" height="10"><line x1="0" y1="5" x2="34" y2="5" stroke="#D5AE62" stroke-width="2" stroke-dasharray="5 4"/></svg>تفسیری (B)</div>
+        <div><svg width="34" height="10"><line x1="0" y1="5" x2="34" y2="5" stroke="#A6AD8B" stroke-width="2"/></svg>نظری</div>
+      </div>
+      <div class="zoombar">
+        <button id="zin" aria-label="بزرگ‌نمایی">+</button>
+        <button id="zout" aria-label="کوچک‌نمایی">−</button>
+        <button id="zreset" aria-label="بازنشانی نما">⌂</button>
+      </div>
+    </div>
+
+    <aside class="panel">
+      <div class="card" id="detail" aria-live="polite">
+        <h2>یک نقطه را انتخاب کنید</h2>
+        <p class="hint">روی هر نقطه در نقشه یا هر دفاع در فهرست بزنید تا تعریف، منبع، شاهد شعری و خوانش‌های بدیل را ببینید.</p>
+      </div>
+      <div class="card list" id="list" aria-label="فهرست سازوکارها"></div>
+    </aside>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">باغ معنا — آموزش تعاملی سازوکارهای دفاعی روانی از دریچهٔ شعر و اندیشهٔ ایرانی. محتوای سایت آموزشی است و جایگزین مشاورهٔ متخصص نیست. · <a href="index.html">خانه</a> · <a href="methodology.html">روش‌شناسی</a></div>
+</footer>
+
+<script id="graph-data" type="application/json">{"nodes": [{"id": "hub", "type": "hub", "fa": "باغ معنا", "en": "Garden of Meaning"}, {"id": "d1", "type": "defense", "fa": "انکار در عمل", "en": "Denial in action", "level": "immature", "school": "روان‌کاوی ایگو", "source": "آنا فروید (۱۹۳۶)؛ ویلانت (۱۹۷۷)", "definition": "پذیرفتن یک واقعیت به زبان، اما رفتار کردن برخلاف آن. فرد «می‌داند»، اما طوری زندگی می‌کند که انگار نمی‌داند.", "signal": "فاصلهٔ آشکار میان «حرف» و «عمل»، بدون هیچ احساس تناقض.", "verse": {"text": "عالم بی‌عمل به درخت بی‌ثمر ماند.", "poet": "سعدی، گلستان"}}, {"id": "d2", "type": "defense", "fa": "انکار", "en": "Denial", "level": "narcissistic", "school": "روان‌کاوی کلاسیک", "source": "فروید (۱۹۱۷، Verleugnung)؛ ویلانت (۱۹۷۷)", "definition": "نادیده گرفتن واقعیتی دردناک از جهان بیرون، با آن‌که شواهدش آشکار است؛ فرد «می‌بیند ولی نمی‌بیند». در کوتاه‌مدت از فروپاشی محافظت می‌کند، اما در درازمدت مانع سازگاری می‌شود.", "signal": "جمله‌های «این‌طور نیست» و «چیزی نشده» در برابر شواهد.", "verse": {"text": "شتر دیدی، ندیدی.", "poet": "ضرب‌المثل فارسی"}}, {"id": "d3", "type": "defense", "fa": "ارزش‌کاهی", "en": "Devaluation", "level": "narcissistic", "school": "نظریهٔ رابطهٔ ابژه", "source": "ملانی کلاین؛ کرنبرگ (۱۹۷۵)", "definition": "کم‌ارزش شمردن خود یا دیگری تا نیاز یا دلبستگی به او بی‌معنا شود. معمولاً درست پس از آرمانی‌سازی می‌آید.", "signal": "چرخش یک‌شبه از «عالی» به «بی‌ارزش».", "verse": null}, {"id": "d4", "type": "defense", "fa": "بزرگ‌پنداری / همه‌توانی", "en": "Grandiosity / Omnipotence", "level": "narcissistic", "school": "روان‌کاوی خود", "source": "کوهوت (۱۹۷۱)؛ کرنبرگ (۱۹۷۵)", "definition": "باور به قدرت، اهمیت یا مصونیت بی‌حد برای جبران احساس ناتوانی یا کوچکی.", "signal": "«قوانین برای من فرق دارد»، «بدون من نمی‌شود».", "verse": {"text": "ما ز بالاییم و بالا می‌رویم / ما ز دریاییم و دریا می‌رویم", "poet": "مولانا، دیوان شمس"}}, {"id": "d5", "type": "defense", "fa": "آرمانی‌سازی", "en": "Idealization", "level": "narcissistic", "school": "نظریهٔ رابطهٔ ابژه", "source": "فروید (۱۹۱۴)؛ کوهوت؛ کرنبرگ", "definition": "نسبت دادن کمال مطلق و ویژگی‌های اغراق‌آمیز مثبت به دیگری یا خود. فروید عاشق شدن را با «فرابرآوردِ جنسی» معشوق همراه دانست: عاشق، معشوق را از دریچهٔ آرمان‌های خود می‌بیند، نه آن‌گونه که هست.", "signal": "بی‌نقص‌دیدن دیگری در آغاز رابطه.", "verse": {"text": "مرده بدم زنده شدم گریه بدم خنده شدم / دولت عشق آمد و من دولت پاینده شدم", "poet": "مولانا، دیوان شمس"}}, {"id": "d6", "type": "defense", "fa": "درون‌فکنی", "en": "Introjection", "level": "immature", "school": "روان‌کاوی کلاسیک", "source": "فرنتسی (۱۹۰۹)؛ فروید (۱۹۲۳)؛ کلاین", "definition": "به درون بردن نمادین یک «ابژه» (شخص مهم) یا ویژگی‌های او، چنان‌که مرز میان خود و دیگری کم‌رنگ می‌شود. فرنتسی این مفهوم را مطرح کرد و در عشق‌های عمیق و سوگ به‌روشنی دیده می‌شود.", "signal": "باورها و لحن‌هایی که «همان» والد یا معلم‌اند، اما «من» حساب می‌شوند.", "verse": {"text": "ای برادر تو همان اندیشه‌ای / مابقی تو استخوان و ریشه‌ای", "poet": "مولانا، مثنوی معنوی"}}, {"id": "d7", "type": "defense", "fa": "همانندسازی درون‌فکنده", "en": "Introjective identification", "level": "neurotic", "school": "روان‌کاوی ابژه‌رابطه‌ای", "source": "کلاین (۱۹۳۴)", "definition": "رفتار کردن مطابق تصویری که از دیگری درون خود ساخته‌ایم؛ حتی وقتی آن شخص حضور ندارد.", "signal": "صدای دیگران که از گلوی ما بیرون می‌آید.", "verse": {"text": "هر که با بدان نشیند، خود بدان شود.", "poet": "سعدی، گلستان"}}, {"id": "d8", "type": "defense", "fa": "همانندسازی فرافکنانه", "en": "Projective identification", "level": "narcissistic", "school": "نظریهٔ رابطهٔ ابژه", "source": "ملانی کلاین (۱۹۴۶)؛ بیون (۱۹۵۵)", "definition": "بیرون افکندن بخشی از خود در دیگری و سپس واداشتن او به رفتار متناسب با آن؛ برخلاف فرافکنی ساده، دیگری واقعاً «گرفتار» می‌شود.", "signal": "دیگران ناگهان همان چیزی می‌شوند که از آن‌ها می‌ترسیدیم.", "verse": {"text": "این جهان کوه است و فعل ما ندا / سوی ما آید نداها را صدا", "poet": "مولانا، مثنوی معنوی"}}, {"id": "d9", "type": "defense", "fa": "دوپره‌سازی", "en": "Splitting", "level": "narcissistic", "school": "نظریهٔ رابطهٔ ابژه", "source": "ملانی کلاین؛ کرنبرگ (۱۹۷۵)", "definition": "دیدن خود و دیگران به‌صورت یکسره خوب یا یکسره بد و ناتوانی در یکپارچه‌کردن ویژگی‌های متضاد در یک تصویر واحد.", "signal": "«یا با منی یا علیه من»، بدون طیف میانی.", "verse": {"text": "ما ز یاران چشم یاری داشتیم / خود غلط بود آن چه ما پنداشتیم", "poet": "حافظ"}}, {"id": "d10", "type": "defense", "fa": "واپس‌روی لیبیدویی", "en": "Libidinal regression", "level": "immature", "school": "روان‌کاوی کلاسیک", "source": "فروید (۱۹۱۷)", "definition": "بازگشت انرژی عاطفی به مراحل کودکانهٔ رشد در برابر ناکامی؛ دلبستگی به اشخاص یا شیوه‌های دوران پیشین.", "signal": "در بحران، ناگهان «بچه» می‌شویم.", "verse": {"text": "هر کسی کو دور ماند از اصل خویش / باز جوید روزگار وصل خویش", "poet": "مولانا، مثنوی معنوی"}}, {"id": "d11", "type": "defense", "fa": "پرخاشگری پنهان", "en": "Passive aggression", "level": "neurotic", "school": "روان‌کاوی ایگو", "source": "ویلانت (۱۹۷۷)؛ DSM-IV (۱۹۹۴)", "definition": "بیان غیرمستقیم پرخاشگری از راه تأخیر، فراموشی، ناکارآمدی عمدی یا شکایت‌های پی‌درپی، بی‌آن‌که خشم مستقیم اعلام شود.", "signal": "«فراموش کردم»، «دیر شد»، «نمی‌دانستم» که همیشه به ضرر همان نفر تمام می‌شود.", "verse": null}, {"id": "d12", "type": "defense", "fa": "از منفعل به فعال", "en": "Turning passive into active", "level": "neurotic", "school": "روان‌کاوی ایگو", "source": "فروید (۱۹۲۰)؛ آنا فروید (۱۹۳۶)", "definition": "تبدیل نقش انفعالیِ «آزاردیده» به نقش فعال، گاه با بازی‌کردن نقش آزاردهنده، تا حس کنترل بازگردد.", "signal": "کسی که آزار دیده، همان رفتار را با دیگری تکرار می‌کند.", "verse": null}, {"id": "d13", "type": "defense", "fa": "فرافکنی", "en": "Projection", "level": "immature", "school": "روان‌کاوی کلاسیک", "source": "فروید (۱۸۹۵، ۱۹۱۱)؛ ویلانت (۱۹۷۷)", "definition": "نسبت دادن ناخودآگاه امیال، احساسات یا ویژگی‌های ناپذیرفتنیِ خود به دیگری. فرد آن‌چه را در درون تاب نمی‌آورد «بیرون» می‌گذارد و سپس در دیگری با آن می‌جنگد. فروید آن را در تحلیل پروندهٔ شربر، سازوکار اصلی پارانویا دانست.", "signal": "آن‌چه در دیگران بیش از همه آزارمان می‌دهد، اغلب تکه‌ای از خودمان است.", "verse": {"text": "تو خود حجاب خودی حافظ از میان برخیز", "poet": "حافظ"}}, {"id": "d14", "type": "defense", "fa": "سرزنش فرافکنانه", "en": "Projective blame", "level": "immature", "school": "روان‌کاوی ایگو", "source": "ویلانت (۱۹۷۷)؛ پری (۱۹۹۰)", "definition": "سرزنش دیگران به‌جای پذیرش خطا، با نسبت دادن نیت بد به آنان.", "signal": "پرسش «چه کسی مقصر است؟» همیشه پیش از «چه اتفاقی افتاد؟» می‌آید.", "verse": null}, {"id": "d15", "type": "defense", "fa": "همانندسازی با خواسته‌های والدین", "en": "Identification with parental demands", "level": "neurotic", "school": "روان‌کاوی کلاسیک", "source": "فروید (۱۹۲۳، مفهوم فراخود)", "definition": "جذب انتظارات والدین به‌عنوان بخشی از هویت خود برای حفظ دلبستگی؛ پایهٔ شکل‌گیری «فراخود» در نظریهٔ فروید.", "signal": "«من این را می‌خواهم» که در واقع «آن‌ها این را می‌خواستند».", "verse": null}, {"id": "d16", "type": "defense", "fa": "همانندسازی با پرخاشگر", "en": "Identification with the aggressor", "level": "neurotic", "school": "روان‌کاوی ایگو", "source": "آنا فروید (۱۹۳۶)", "definition": "همانند شدن با کسی که آسیب زده تا از ترس نجات یابیم و قدرت کسب کنیم.", "signal": "ترس از کسی، ناگهان به تقلید از همان کسی می‌انجامد.", "verse": null}, {"id": "d17", "type": "defense", "fa": "همانندسازی با الگوی آرمانی", "en": "Identification with the ideal object", "level": "neurotic", "school": "روان‌کاوی ایگو", "source": "فروید (۱۹۲۱)", "definition": "جذب ویژگی‌های یک الگوی آرمانی به خود برای تقویت عزت نفس؛ در شکل سازنده‌اش راهی برای رشد است.", "signal": "تقلید از کسی که تحسینش می‌کنیم؛ پرسش این است که آیا «خود» در آن حفظ می‌ماند.", "verse": {"text": "هفت شهر عشق را عطار گشت / ما هنوز اندر خم یک کوچه‌ایم", "poet": "عطار، منطق‌الطیر"}}, {"id": "d18", "type": "defense", "fa": "همانندسازی با قربانی", "en": "Identification with the victim", "level": "neurotic", "school": "روان‌کاوی ایگو", "source": "ویلانت (۱۹۷۷)", "definition": "خود را در نقش قربانی دیدن برای توجیه رنج یا فرار از مسئولیت؛ گاه بر پایهٔ همدلی با فردی آسیب‌دیده.", "signal": "جمله‌های «همیشه من»، «هیچ‌وقت به من».", "verse": null}, {"id": "d19", "type": "defense", "fa": "جبران نواقص و کمبودها", "en": "Compensation", "level": "neurotic", "school": "روان‌کاوی فردی (آدلر)", "source": "آدلر (۱۹۰۷)", "definition": "کوشش برای پر کردن کمبود واقعی یا خیالی از راه دستاورد یا توانایی دیگر؛ آدلر آن را محرک اصلی رشد می‌دانست.", "signal": "تلاش شدید در یک حوزه برای پنهان‌کردن کمبود در حوزه‌ای دیگر.", "verse": {"text": "کلاغ خواست راه رفتن کبک را یاد بگیرد، راه رفتن خودش را هم فراموش کرد.", "poet": "ضرب‌المثل فارسی"}}, {"id": "d20", "type": "defense", "fa": "تجزیه", "en": "Dissociation", "level": "immature", "school": "روان‌کاوی ایگو", "source": "ژانه (۱۸۸۹)؛ فروید (۱۸۹۴)؛ DSM-IV", "definition": "جدا شدن موقت از احساس، حافظه یا هویت خود در برابر تجربهٔ بسیار دردناک.", "signal": "«انگار از بیرون خودم را نگاه می‌کردم».", "verse": null}, {"id": "d21", "type": "defense", "fa": "نمایشی‌سازی", "en": "Dramatization", "level": "immature", "school": "روان‌کاوی ایگو", "source": "ویلانت (۱۹۷۷)", "definition": "اغراق در احساس و رفتار برای جلب توجه و پنهان‌کردن ناامنی درونی.", "signal": "هر رویداد کوچک، به داستانی بزرگ بدل می‌شود.", "verse": null}, {"id": "d22", "type": "defense", "fa": "واپس‌روی ایگو", "en": "Ego regression", "level": "immature", "school": "روان‌کاوی ایگو", "source": "فروید (۱۹۰۰)؛ ویلانت (۱۹۷۷)", "definition": "بازگشت به شیوه‌های کودکانهٔ تفکر و عمل در برابر فشار؛ تصمیم‌گیری و داوری به دیگران سپرده می‌شود.", "signal": "در تنش، ناگهان «دانش‌آموز ترسان» می‌شویم.", "verse": null}, {"id": "d23", "type": "defense", "fa": "واپس‌روی توپوگرافیک", "en": "Topographic regression", "level": "neurotic", "school": "روان‌کاوی کلاسیک", "source": "فروید (۱۹۰۰، تعبیر خواب)", "definition": "بازگشت از تفکر آگاهانه و منطقی (فرایند ثانویه) به لایه‌های ناخودآگاه و تصویری ذهن (فرایند اولیه) در برابر تعارض.", "signal": "زیر فشار، سخن از منطق به تصویر و استعاره می‌پیچد.", "verse": {"text": "دوش دیدم که ملایک در میخانه زدند / گل آدم بسرشتند و به پیمانه زدند", "poet": "حافظ"}}, {"id": "d24", "type": "defense", "fa": "فراموشی", "en": "Forgetting", "level": "neurotic", "school": "روان‌کاوی کلاسیک", "source": "فروید (۱۹۰۱، روان‌کاوی زندگی روزمره)", "definition": "فراموش کردن خاطره یا وظیفه‌ای ناخوشایند برای پرهیز از اضطراب آن.", "signal": "فراموشی‌هایی که همیشه به نفع ما تمام می‌شوند.", "verse": null}, {"id": "d25", "type": "defense", "fa": "عزل عاطفه", "en": "Isolation of affect", "level": "neurotic", "school": "روان‌کاوی ایگو", "source": "فروید (۱۹۲۶)؛ آنا فروید (۱۹۳۶)", "definition": "جدا کردن احساس از افکار یا رویداد مرتبط با آن، چنان‌که فرد واقعیت را می‌داند اما احساسش را تجربه نمی‌کند.", "signal": "روایت دقیق و بی‌رنگِ رویدادی که باید تکان‌دهنده باشد.", "verse": {"text": "این کوزه چو من عاشق زاری بوده است / در بند سر زلف نگاری بوده‌ست", "poet": "خیام"}}, {"id": "d26", "type": "defense", "fa": "سرکوب", "en": "Repression", "level": "neurotic", "school": "روان‌کاوی کلاسیک", "source": "فروید (۱۸۹۵، ۱۹۱۵)", "definition": "فرستادن افکار، امیال یا خاطرات ناپذیرفتنی به لایهٔ ناخودآگاه تا از آگاهی خارج شوند؛ بنیادی‌ترین دفاع در نظریهٔ فروید.", "signal": "«به یاد نمی‌آورم» در مورد چیزی که دیگران به‌روشنی به یاد دارند.", "verse": {"text": "دل می‌رود ز دستم صاحب‌دلان خدا را / دردا که راز پنهان خواهد شد آشکارا", "poet": "حافظ"}}, {"id": "d27", "type": "defense", "fa": "جابه‌جایی", "en": "Displacement", "level": "neurotic", "school": "روان‌کاوی کلاسیک", "source": "فروید (۱۹۰۰)", "definition": "تغییر هدف احساس یا انگیزه از هدف اصلی (و خطرناک) به هدفی بی‌خطرتر یا قابل‌پذیرش‌تر.", "signal": "خشمی که از چیز کوچک منفجر می‌شود، معمولاً جای دیگری شارژ شده است.", "verse": {"text": "ز دست دیده و دل هر دو فریاد / که هر چه دیده بیند دل کند یاد / بسازم خنجری نیشش ز فولاد / زنم بر دیده تا دل گردد آزاد", "poet": "باباطاهر"}}, {"id": "d28", "type": "defense", "fa": "تشکیل واکنش وارونه", "en": "Reaction formation", "level": "neurotic", "school": "روان‌کاوی کلاسیک", "source": "فروید (۱۹۰۸)؛ آنا فروید (۱۹۳۶)", "definition": "نمایش رفتار یا احساسی درست در نقطهٔ مقابلِ میلِ واقعی، برای پنهان‌کردن آن؛ اغراق در فضیلت.", "signal": "اگر در اغراقِ فضیلت، لرزشی از خشم حس شود.", "verse": {"text": "زاهد ظاهرپرست از حال ما آگاه نیست / در حق ما هر چه گوید جای هیچ اکراه نیست", "poet": "حافظ"}}, {"id": "d29", "type": "defense", "fa": "بیرون‌ریزی عملی", "en": "Acting out", "level": "immature", "school": "روان‌کاوی ایگو", "source": "فروید (۱۹۱۴)؛ ویلانت (۱۹۷۷)", "definition": "بیان تنش درونی با عمل، به‌جای سخن؛ فرد به‌جای احساس‌کردنِ احساس، آن را «اجرا» می‌کند.", "signal": "عمل ناگهانی که بعداً خود فرد هم توضیحی برایش ندارد.", "verse": null}, {"id": "d30", "type": "defense", "fa": "ضدّهراس", "en": "Counterphobic", "level": "neurotic", "school": "روان‌کاوی ایگو", "source": "رادو (۱۹۳۲)؛ ویلانت (۱۹۷۷)", "definition": "مواجههٔ آگاهانه با ترس برای کسب قدرت بر آن؛ گاه از راه جست‌وجوی همان موقعیتی که می‌ترساند.", "signal": "«من از چیزی نمی‌ترسم» که بیش از حد تأکید می‌شود.", "verse": {"text": "بیا تا گل برافشانیم و می در ساغر اندازیم / فلک را سقف بشکافیم و طرحی نو دراندازیم", "poet": "حافظ"}}, {"id": "d31", "type": "defense", "fa": "زهد دفاعی (احتشام)", "en": "Asceticism", "level": "neurotic", "school": "روان‌کاوی ایگو", "source": "آنا فروید (۱۹۳۶)", "definition": "فرار از لذت‌های دنیوی برای مقابله با اضطراب یا احساس گناه؛ ترکِ لذت به‌عنوان سپر.", "signal": "«من به این چیزها نیاز ندارم» با لحنی شبیه به بخشیدن دیگران.", "verse": {"text": "ساکنان حرم ستر و عفاف ملکوت / با من راه‌نشین بادهٔ مستانه زدند", "poet": "حافظ"}}, {"id": "d32", "type": "defense", "fa": "کودک‌نگری", "en": "Infantilism", "level": "immature", "school": "روان‌کاوی ایگو", "source": "ویلانت (۱۹۷۷)", "definition": "پذیرش نقش کودکانه و گریز از مسئولیت بزرگسالی؛ انتظار اینکه دیگران «حمایت» کنند.", "signal": "تصمیم‌های مهم همیشه به دیگری سپرده می‌شود.", "verse": {"text": "گفتم غم تو دارم گفتا غمت سر آید / گفتم که ماه من شو گفتا اگر برآید", "poet": "حافظ"}}, {"id": "d33", "type": "defense", "fa": "انکار وجودی", "en": "Existential denial", "level": "immature", "school": "روان‌درمانی وجودی", "source": "یالوم (۱۹۸۰)", "definition": "انکار واقعیت مرگ، پیری و محدودیت‌های وجودی برای گریز از اضطراب مرگ.", "signal": "بحث مرگ و پیری همیشه با تغییر موضوع تمام می‌شود.", "verse": {"text": "این قافله عمر عجب می‌گذرد / دریاب دمی که با طرب می‌گذرد", "poet": "خیام"}}, {"id": "d34", "type": "defense", "fa": "توجه گزینشی", "en": "Selective attention", "level": "neurotic", "school": "روان‌شناسی شناختی", "source": "ویلانت (۱۹۷۷)؛ ادیر (۱۹۶۱)", "definition": "توجه به بخش‌های دلپذیر و نادیده‌گرفتن بخش‌های تهدیدکنندهٔ واقعیت.", "signal": "«من فقط به مثبت‌ها فکر می‌کنم» وقتی مسئله‌ای واقعی در کار است.", "verse": null}, {"id": "d35", "type": "defense", "fa": "توجیه", "en": "Rationalization", "level": "neurotic", "school": "روان‌کاوی ایگو", "source": "جونز (۱۹۰۸)؛ آنا فروید (۱۹۳۶)", "definition": "ساختن دلیل منطقی‌نما برای پذیرش ناکامی یا رفتار ناپذیرفتنی، تا «خود» در امان بماند.", "signal": "دلیل‌ها همیشه آماده‌اند، اما هیچ‌وقت «من» در آن‌ها نیست.", "verse": null}, {"id": "d36", "type": "defense", "fa": "الگوسازی", "en": "Modeling", "level": "neurotic", "school": "یادگیری اجتماعی", "source": "بندورا (۱۹۷۷)", "definition": "تقلید از رفتار دیگران برای حفظ دلبستگی یا امنیت؛ در شکل سازنده‌اش پایهٔ یادگیری اجتماعی است.", "signal": "رفتارهایی که «مال ما نیست»، از کسی آمده که برایش احساس امنیت داشتیم.", "verse": null}, {"id": "d37", "type": "defense", "fa": "عقلانی‌سازی", "en": "Intellectualization", "level": "neurotic", "school": "روان‌کاوی ایگو", "source": "آنا فروید (۱۹۳۶)", "definition": "فاصله‌گرفتن از احساس با پرداختن به جنبهٔ انتزاعی و فکریِ یک موقعیت دردناک.", "signal": "واژگان فنی و دقیق، بی‌هیچ «من» و «حالم».", "verse": {"text": "اسرار ازل را نه تو دانی و نه من / وین حرف معما نه تو خوانی و نه من / هست از پس پرده گفتگوی من و تو / چون پرده برافتد نه تو مانی و نه من", "poet": "خیام"}}, {"id": "d38", "type": "defense", "fa": "گوشه‌گیری اجتماعی", "en": "Social isolation", "level": "immature", "school": "روان‌کاوی ایگو", "source": "ویلانت (۱۹۷۷)", "definition": "گریز از تماس‌های اجتماعی برای حفظ امنیت روانی؛ گاهی در قالب «تنها بودنِ ترجیحی».", "signal": "انزوا وقتی آرامش نمی‌آورد، بلکه بی‌قراری را پنهان می‌کند.", "verse": {"text": "غلام همت آنم که زیر چرخ کبود / ز هر چه رنگ تعلق پذیرد آزادست", "poet": "حافظ"}}, {"id": "d39", "type": "defense", "fa": "بزرگ‌نمایی و فاجعه‌سازی", "en": "Catastrophizing", "level": "neurotic", "school": "روان‌شناسی شناختی", "source": "بک (۱۹۷۶)؛ ویلانت (۱۹۷۷)", "definition": "دیدن یک رویداد کوچک به‌عنوان فاجعه‌ای بزرگ، برای جلب توجه یا آماده‌شدن برای بدترین حالت.", "signal": "جمله‌های «همه‌چیز تمام شد»، «همیشه»، «هیچ‌وقت».", "verse": null}, {"id": "d40", "type": "defense", "fa": "پیش‌بینی", "en": "Anticipation", "level": "mature", "school": "مکتب ویلانت", "source": "ویلانت (۱۹۷۷)؛ DSM-IV (۱۹۹۴)", "definition": "پیش‌بینی واقع‌بینانهٔ پیامدها و آمادگی درونی برای آن‌ها؛ چهرهٔ بالغِ نگرانی.", "signal": "«اگر شود، این کار را می‌کنم» به‌جای «نباشد که…».", "verse": {"text": "یوسف گمگشته بازآید به کنعان غم مخور / کلبهٔ احزان شود روزی گلستان غم مخور", "poet": "حافظ"}}, {"id": "d41", "type": "defense", "fa": "والایش", "en": "Sublimation", "level": "mature", "school": "روان‌کاوی کلاسیک", "source": "فروید (۱۹۰۵، ۱۹۱۵)", "definition": "تبدیل امیال ناپذیرفتنی به رفتارها و آثاری سازنده و ارزشمند؛ نمونهٔ کامل دفاع بالغ.", "signal": "رنج، به اثری بدل می‌شود که دیگران هم از آن بهره می‌برند.", "verse": {"text": "بشنو این نی چون شکایت می‌کند / از جدایی‌ها حکایت می‌کند", "poet": "مولانا، مثنوی معنوی"}}, {"id": "d42", "type": "defense", "fa": "شوخ‌طبعی", "en": "Humor", "level": "mature", "school": "مکتب ویلانت", "source": "فروید (۱۹۲۷)؛ ویلانت (۱۹۷۷)", "definition": "استفاده از طنز برای مقابله با استرس یا درد، بدون انکارِ آن؛ خندیدن به خود و وضعیت.", "signal": "خنده‌ای که درد را کوچک می‌کند، نه پنهان.", "verse": {"text": "صلاح کار کجا و من خراب کجا / ببین تفاوت ره کز کجاست تا به کجا", "poet": "حافظ"}}, {"id": "d43", "type": "defense", "fa": "فرونشانی آگاهانه", "en": "Conscious suppression", "level": "mature", "school": "مکتب ویلانت", "source": "ویلانت (۱۹۷۷)", "definition": "کنار گذاشتن آگاهانه و موقتِ افکار یا احساسی برای پرداختن به آن‌ها در زمان مناسب؛ برخلاف سرکوب، ارادی است.", "signal": "«الان به این نمی‌پردازم؛ شب فکر می‌کنم».", "verse": {"text": "رسید مژده که ایام غم نخواهد ماند / چنان نماند چنین نیز هم نخواهد ماند", "poet": "حافظ"}}, {"id": "d44", "type": "defense", "fa": "پیوندجویی (یاری‌خواهی)", "en": "Affiliation", "level": "mature", "school": "مکتب ویلانت", "source": "ویلانت (۱۹۷۷)؛ DSM-IV (۱۹۹۴)", "definition": "طلب کمک یا حمایت از دیگران برای مدیریت استرس؛ به رسمیت شناختن نیاز به همراه.", "signal": "در سختی، اول «به کی زنگ بزنم؟» می‌آید، نه «از کی مخفی کنم؟».", "verse": {"text": "درخت دوستی بنشان که کام دل به بار آرد / نهال دشمنی برکن که رنج بی‌شمار آرد", "poet": "حافظ"}}, {"id": "d45", "type": "defense", "fa": "خودمشاهده‌گری", "en": "Self-observation", "level": "mature", "school": "مکتب ویلانت", "source": "فروید (۱۹۱۴)؛ ویلانت (۱۹۷۷)", "definition": "نگاه کردن آگاهانه و بی‌داوری به افکار، احساس‌ها و انگیزه‌های خود؛ فاصله‌گرفتن سالم از تجربه.", "signal": "«الان دارم این کار را می‌کنم» گفته می‌شود، در حالِ انجام.", "verse": {"text": "توانا بود هر که دانا بود / ز دانش دل پیر برنا بود", "poet": "سعدی، گلستان"}}, {"id": "d46", "type": "defense", "fa": "حضور در لحظه", "en": "Mindfulness", "level": "mature", "school": "روان‌شناسی توجه", "source": "کابات-زین (۱۹۹۰)؛ الحاقی به فهرست بالغ‌ها", "definition": "توجه آگاهانه و بی‌قضاوت به تجربهٔ کنون، بدون گریز یا چنگ‌زدن.", "signal": "تنفس، در بحران هم حس می‌شود.", "verse": {"text": "آب کم جو تشنگی آور به دست / تا بجوشد آب از بالا و پست", "poet": "مولانا، مثنوی معنوی"}}, {"id": "d47", "type": "defense", "fa": "تمرکز", "en": "Focus / Flow", "level": "mature", "school": "روان‌شناسی مثبت‌گرا", "source": "چیکسنت‌میهای (۱۹۹۰)؛ الحاقی به فهرست بالغ‌ها", "definition": "جمع‌کردن توجه بر یک هدف معنادار؛ تجربهٔ «غرقگی» که استرس را به چالش بدل می‌کند.", "signal": "زمان، در کار معنادار گم می‌شود.", "verse": {"text": "ای پسر هرگه نیاید به کارت / پیشه‌ای پیش گیر از صد چیز یکیست", "poet": "سعدی"}}, {"id": "th-freud", "type": "theorist", "fa": "زیگموند فروید", "en": "Sigmund Freud"}, {"id": "th-a-na-f", "type": "theorist", "fa": "آنا فروید", "en": "Anna Freud"}, {"id": "th-klein", "type": "theorist", "fa": "ملانی کلاین", "en": "Melanie Klein"}, {"id": "th-kernberg", "type": "theorist", "fa": "اُتو کرنبرگ", "en": "Otto Kernberg"}, {"id": "th-kohut", "type": "theorist", "fa": "هاینتس کوهوت", "en": "Heinz Kohut"}, {"id": "th-vaillant", "type": "theorist", "fa": "جورج ویلانت", "en": "George Vaillant"}, {"id": "th-adler", "type": "theorist", "fa": "آلفرد آدلر", "en": "Alfred Adler"}, {"id": "th-ferenczi", "type": "theorist", "fa": "شاندور فرنتسی", "en": "Sándor Ferenczi"}, {"id": "th-janet", "type": "theorist", "fa": "پیر ژانه", "en": "Pierre Janet"}, {"id": "th-rado", "type": "theorist", "fa": "شاندور رادو", "en": "Sándor Radó"}, {"id": "th-jones", "type": "theorist", "fa": "ارنست جونز", "en": "Ernest Jones"}, {"id": "th-yalom", "type": "theorist", "fa": "اروین یالوم", "en": "Irvin Yalom"}, {"id": "th-bandura", "type": "theorist", "fa": "آلبرت بندورا", "en": "Albert Bandura"}, {"id": "th-beck", "type": "theorist", "fa": "آرون بک", "en": "Aaron Beck"}, {"id": "th-kabat-zinn", "type": "theorist", "fa": "جان کابات-زین", "en": "Jon Kabat-Zinn"}, {"id": "th-csikszentmihalyi", "type": "theorist", "fa": "میهای چیکسنت‌میهای", "en": "Mihaly Csikszentmihalyi"}, {"id": "poet-سعدی", "fa": "سعدی", "key": "سعدی", "type": "poet"}, {"id": "poet-ضرب-المثل-فارسی", "fa": "ضرب‌المثل فارسی", "key": "ضرب‌المثل فارسی", "type": "poet"}, {"id": "poet-مولانا", "fa": "مولانا", "key": "مولانا", "type": "poet"}, {"id": "poet-حافظ", "fa": "حافظ", "key": "حافظ", "type": "poet"}, {"id": "poet-عطار", "fa": "عطار", "key": "عطار", "type": "poet"}, {"id": "poet-خیام", "fa": "خیام", "key": "خیام", "type": "poet"}, {"id": "poet-باباطاهر", "fa": "باباطاهر", "key": "باباطاهر", "type": "poet"}], "edges": [{"source": "th-a-na-f", "target": "d1", "relation": "theoretical", "confidence": "high"}, {"source": "th-vaillant", "target": "d1", "relation": "theoretical", "confidence": "high"}, {"source": "d1", "target": "poet-سعدی", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-freud", "target": "d2", "relation": "theoretical", "confidence": "high"}, {"source": "th-vaillant", "target": "d2", "relation": "theoretical", "confidence": "high"}, {"source": "d2", "target": "poet-ضرب-المثل-فارسی", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-klein", "target": "d3", "relation": "theoretical", "confidence": "high"}, {"source": "th-kernberg", "target": "d3", "relation": "theoretical", "confidence": "moderate"}, {"source": "th-kohut", "target": "d4", "relation": "theoretical", "confidence": "moderate"}, {"source": "th-kernberg", "target": "d4", "relation": "theoretical", "confidence": "moderate"}, {"source": "d4", "target": "poet-مولانا", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-freud", "target": "d5", "relation": "theoretical", "confidence": "high"}, {"source": "th-kohut", "target": "d5", "relation": "theoretical", "confidence": "moderate"}, {"source": "th-kernberg", "target": "d5", "relation": "theoretical", "confidence": "moderate"}, {"source": "d5", "target": "poet-مولانا", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-ferenczi", "target": "d6", "relation": "theoretical", "confidence": "moderate"}, {"source": "th-freud", "target": "d6", "relation": "theoretical", "confidence": "high"}, {"source": "th-klein", "target": "d6", "relation": "theoretical", "confidence": "high"}, {"source": "d6", "target": "poet-مولانا", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-klein", "target": "d7", "relation": "theoretical", "confidence": "high"}, {"source": "d7", "target": "poet-سعدی", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-klein", "target": "d8", "relation": "theoretical", "confidence": "high"}, {"source": "d8", "target": "poet-مولانا", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-klein", "target": "d9", "relation": "theoretical", "confidence": "high"}, {"source": "th-kernberg", "target": "d9", "relation": "theoretical", "confidence": "moderate"}, {"source": "d9", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-freud", "target": "d10", "relation": "theoretical", "confidence": "high"}, {"source": "d10", "target": "poet-مولانا", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-vaillant", "target": "d11", "relation": "theoretical", "confidence": "high"}, {"source": "th-freud", "target": "d12", "relation": "theoretical", "confidence": "high"}, {"source": "th-a-na-f", "target": "d12", "relation": "theoretical", "confidence": "high"}, {"source": "th-freud", "target": "d13", "relation": "theoretical", "confidence": "high"}, {"source": "th-vaillant", "target": "d13", "relation": "theoretical", "confidence": "high"}, {"source": "d13", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-vaillant", "target": "d14", "relation": "theoretical", "confidence": "high"}, {"source": "th-freud", "target": "d15", "relation": "theoretical", "confidence": "high"}, {"source": "th-a-na-f", "target": "d16", "relation": "theoretical", "confidence": "high"}, {"source": "th-freud", "target": "d17", "relation": "theoretical", "confidence": "high"}, {"source": "d17", "target": "poet-عطار", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-vaillant", "target": "d18", "relation": "theoretical", "confidence": "high"}, {"source": "th-adler", "target": "d19", "relation": "theoretical", "confidence": "moderate"}, {"source": "d19", "target": "poet-ضرب-المثل-فارسی", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-janet", "target": "d20", "relation": "theoretical", "confidence": "moderate"}, {"source": "th-freud", "target": "d20", "relation": "theoretical", "confidence": "high"}, {"source": "th-vaillant", "target": "d21", "relation": "theoretical", "confidence": "high"}, {"source": "th-freud", "target": "d22", "relation": "theoretical", "confidence": "high"}, {"source": "th-vaillant", "target": "d22", "relation": "theoretical", "confidence": "high"}, {"source": "th-freud", "target": "d23", "relation": "theoretical", "confidence": "high"}, {"source": "d23", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-freud", "target": "d24", "relation": "theoretical", "confidence": "high"}, {"source": "th-freud", "target": "d25", "relation": "theoretical", "confidence": "high"}, {"source": "th-a-na-f", "target": "d25", "relation": "theoretical", "confidence": "high"}, {"source": "d25", "target": "poet-خیام", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-freud", "target": "d26", "relation": "theoretical", "confidence": "high"}, {"source": "d26", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-freud", "target": "d27", "relation": "theoretical", "confidence": "high"}, {"source": "d27", "target": "poet-باباطاهر", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-freud", "target": "d28", "relation": "theoretical", "confidence": "high"}, {"source": "th-a-na-f", "target": "d28", "relation": "theoretical", "confidence": "high"}, {"source": "d28", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-freud", "target": "d29", "relation": "theoretical", "confidence": "high"}, {"source": "th-vaillant", "target": "d29", "relation": "theoretical", "confidence": "high"}, {"source": "th-rado", "target": "d30", "relation": "theoretical", "confidence": "moderate"}, {"source": "th-vaillant", "target": "d30", "relation": "theoretical", "confidence": "high"}, {"source": "d30", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-a-na-f", "target": "d31", "relation": "theoretical", "confidence": "high"}, {"source": "d31", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-vaillant", "target": "d32", "relation": "theoretical", "confidence": "high"}, {"source": "d32", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-yalom", "target": "d33", "relation": "theoretical", "confidence": "moderate"}, {"source": "d33", "target": "poet-خیام", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-vaillant", "target": "d34", "relation": "theoretical", "confidence": "high"}, {"source": "th-jones", "target": "d35", "relation": "theoretical", "confidence": "moderate"}, {"source": "th-a-na-f", "target": "d35", "relation": "theoretical", "confidence": "high"}, {"source": "th-bandura", "target": "d36", "relation": "theoretical", "confidence": "moderate"}, {"source": "th-a-na-f", "target": "d37", "relation": "theoretical", "confidence": "high"}, {"source": "d37", "target": "poet-خیام", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-vaillant", "target": "d38", "relation": "theoretical", "confidence": "high"}, {"source": "d38", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-beck", "target": "d39", "relation": "theoretical", "confidence": "moderate"}, {"source": "th-vaillant", "target": "d40", "relation": "theoretical", "confidence": "high"}, {"source": "d40", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-freud", "target": "d41", "relation": "theoretical", "confidence": "high"}, {"source": "d41", "target": "poet-مولانا", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-freud", "target": "d42", "relation": "theoretical", "confidence": "high"}, {"source": "th-vaillant", "target": "d42", "relation": "theoretical", "confidence": "high"}, {"source": "d42", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-vaillant", "target": "d43", "relation": "theoretical", "confidence": "high"}, {"source": "d43", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-vaillant", "target": "d44", "relation": "theoretical", "confidence": "high"}, {"source": "d44", "target": "poet-حافظ", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-freud", "target": "d45", "relation": "theoretical", "confidence": "high"}, {"source": "th-vaillant", "target": "d45", "relation": "theoretical", "confidence": "high"}, {"source": "d45", "target": "poet-سعدی", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-kabat-zinn", "target": "d46", "relation": "theoretical", "confidence": "moderate"}, {"source": "d46", "target": "poet-مولانا", "relation": "interpretive", "confidence": "moderate", "level": "B"}, {"source": "th-csikszentmihalyi", "target": "d47", "relation": "theoretical", "confidence": "moderate"}, {"source": "d47", "target": "poet-سعدی", "relation": "interpretive", "confidence": "moderate", "level": "B"}], "stats": {"defenses": 47, "theorists": 16, "poets": 7, "edges": 98}}</script>
+<script>
+(function(){
+"use strict";
+const DATA = JSON.parse(document.getElementById('graph-data').textContent);
+const SVGNS = "http://www.w3.org/2000/svg";
+const svg = document.getElementById('graph');
+const VB = {w: 1720, h: 1000, cx: 780, cy: 505};
+const TIER_FA = {mature:"بالغ", neurotic:"روان‌رنجورانه", immature:"نابالغ", narcissistic:"آغازین"};
+const TIER_COLOR = {mature:"#3E7A58", neurotic:"#C9A14E", immature:"#D98A63", narcissistic:"#6E93C9"};
+const LEVEL_ORDER = ["mature","neurotic","immature","narcissistic"];
+const RING = {mature: 118, neurotic: 205, immature: 288, narcissistic: 362};
+const POET_R = 445;
+
+// ---------- layout ----------
+const pos = {};
+const hub = {id:"hub"};
+pos["hub"] = {x: VB.cx, y: VB.cy};
+const byLevel = {mature:[], neurotic:[], immature:[], narcissistic:[]};
+DATA.nodes.forEach(n=>{ if(n.type==="defense") byLevel[n.level]?.push(n); });
+LEVEL_ORDER.forEach((lv, li)=>{
+  const arr = byLevel[lv] || [];
+  const r = RING[lv];
+  arr.forEach((n,i)=>{
+    const base = -Math.PI/2 + (Math.PI*2*i)/arr.length + li*0.35;
+    pos[n.id] = {x: VB.cx + Math.cos(base)*r, y: VB.cy + Math.sin(base)*r};
+  });
+});
+const poets = DATA.nodes.filter(n=>n.type==="poet");
+poets.forEach((n,i)=>{
+  const base = -Math.PI/2 + (Math.PI*2*i)/poets.length + 0.18;
+  pos[n.id] = {x: VB.cx + Math.cos(base)*POET_R, y: VB.cy + Math.sin(base)*POET_R};
+});
+const theorists = DATA.nodes.filter(n=>n.type==="theorist");
+theorists.forEach((n,i)=>{
+  pos[n.id] = {x: 1615, y: 68 + i*57.5};
+});
+
+// ---------- svg skeleton ----------
+svg.setAttribute('viewBox', `0 0 ${VB.w} ${VB.h}`);
+const viewport = document.createElementNS(SVGNS,'g');
+svg.appendChild(viewport);
+const gEdges = document.createElementNS(SVGNS,'g');
+const gRings = document.createElementNS(SVGNS,'g');
+const gNodes = document.createElementNS(SVGNS,'g');
+viewport.append(gRings, gEdges, gNodes);
+
+// rings backdrop
+LEVEL_ORDER.forEach(lv=>{
+  const c = document.createElementNS(SVGNS,'circle');
+  c.setAttribute('cx',VB.cx); c.setAttribute('cy',VB.cy); c.setAttribute('r',RING[lv]);
+  c.setAttribute('fill','none'); c.setAttribute('stroke','#D5AE62'); c.setAttribute('stroke-opacity','0.13'); c.setAttribute('stroke-dasharray','3 9'); c.setAttribute('stroke-width','1.6');
+  gRings.appendChild(c);
+});
+
+const nodeById = {};
+DATA.nodes.forEach(n=>nodeById[n.id]=n);
+
+// edges
+const edgeEls = [];
+DATA.edges.forEach(e=>{
+  const a = pos[e.source], b = pos[e.target];
+  if(!a || !b) return;
+  const mx = (a.x+b.x)/2, my=(a.y+b.y)/2;
+  const dx = b.x-a.x, dy = b.y-a.y;
+  const len = Math.hypot(dx,dy)||1;
+  const nx = -dy/len, ny = dx/len;
+  const k = e.relation==="interpretive" ? 0.16*len*Math.sign((b.x-VB.cx)*ny - (b.y-VB.cy)*nx || 1) : 0.08*len;
+  const path = document.createElementNS(SVGNS,'path');
+  path.setAttribute('d', `M ${a.x} ${a.y} Q ${mx+nx*k} ${my+ny*k} ${b.x} ${b.y}`);
+  path.setAttribute('fill','none');
+  if(e.relation==="interpretive"){
+    path.setAttribute('stroke','#D5AE62'); path.setAttribute('stroke-width','2'); path.setAttribute('stroke-dasharray','6 5'); path.setAttribute('stroke-opacity','.8');
+  }else{
+    path.setAttribute('stroke','#A6AD8B'); path.setAttribute('stroke-width','1.6'); path.setAttribute('stroke-opacity','.55');
+  }
+  path.dataset.relation = e.relation;
+  path.dataset.source = e.source; path.dataset.target = e.target;
+  gEdges.appendChild(path); edgeEls.push(path);
+});
+
+// nodes
+const nodeEls = {};
+function mkNode(n){
+  const p = pos[n.id]; if(!p) return;
+  const g = document.createElementNS(SVGNS,'g');
+  g.setAttribute('transform',`translate(${p.x},${p.y})`);
+  g.setAttribute('tabindex','0'); g.setAttribute('role','button'); g.setAttribute('focusable','true');
+  g.dataset.id = n.id; g.dataset.type = n.type; if(n.level) g.dataset.level = n.level;
+  let r=22, fill='#31493e', stroke='#D5AE62';
+  if(n.type==="defense"){ r = 15; fill = TIER_COLOR[n.level]||'#888'; stroke='#101f18'; }
+  else if(n.type==="theorist"){ r = 15.5; fill='#A6AD8B'; stroke='#38432c'; }
+  else if(n.type==="poet"){ r = 17; fill='#D5AE62'; stroke='#4a3a14'; }
+  else if(n.type==="hub"){ r = 46; fill='#263F35'; stroke='#D5AE62'; }
+  // invisible generous hit target (better for touch & click precision)
+  const hit = document.createElementNS(SVGNS,'circle');
+  hit.setAttribute('r', r + 11); hit.setAttribute('fill','rgba(0,0,0,0)'); hit.setAttribute('pointer-events','all');
+  g.appendChild(hit);
+  const c = document.createElementNS(SVGNS,'circle');
+  c.setAttribute('r', r); c.setAttribute('fill', fill); c.setAttribute('stroke', stroke); c.setAttribute('stroke-width', n.type==="hub"?3:1.6);
+  g.appendChild(c);
+  if(n.type==="hub"){
+    const t = document.createElementNS(SVGNS,'text');
+    t.textContent = 'باغ معنا'; t.setAttribute('text-anchor','middle'); t.setAttribute('y','6');
+    t.setAttribute('fill','#EDE6D3'); t.setAttribute('font-size','17'); t.setAttribute('font-weight','800'); t.setAttribute('font-family','Estedad');
+    g.appendChild(t);
+  } else {
+    const title = document.createElementNS(SVGNS,'title'); title.textContent = n.fa + (n.en?` — ${n.en}`:'');
+    g.appendChild(title);
+    const t = document.createElementNS(SVGNS,'text');
+    const short = n.fa.length>22 ? n.fa.slice(0,21)+'…' : n.fa;
+    t.textContent = short;
+    t.setAttribute('text-anchor','middle');
+    if(n.type==="defense"){
+      const ang = Math.atan2(p.y-VB.cy, p.x-VB.cx);
+      const lx = Math.cos(ang)*(16+8), ly = Math.sin(ang)*(16+8)+4;
+      t.setAttribute('x', lx); t.setAttribute('y', ly);
+      t.setAttribute('text-anchor', Math.cos(ang) > 0.25 ? 'start' : (Math.cos(ang) < -0.25 ? 'end' : 'middle'));
+      t.setAttribute('font-size','11.5'); t.setAttribute('fill','#EDE6D3');
+    } else if(n.type==="theorist"){
+      t.setAttribute('x', -22); t.setAttribute('y', 4); t.setAttribute('text-anchor','end');
+      t.setAttribute('font-size','12'); t.setAttribute('fill','#DCE4D6');
+    } else {
+      t.setAttribute('x', 0); t.setAttribute('y', 28); t.setAttribute('font-size','13'); t.setAttribute('font-weight','700'); t.setAttribute('fill','#E9D9A8');
+    }
+    t.setAttribute('font-family','Vazirmatn');
+    g.appendChild(t);
+  }
+  g.addEventListener('click', ()=>select(n.id));
+  g.addEventListener('keydown', (ev)=>{ if(ev.key==='Enter'||ev.key===' '){ ev.preventDefault(); select(n.id);} });
+  gNodes.appendChild(g); nodeEls[n.id]=g;
+}
+DATA.nodes.forEach(mkNode);
+
+// pan & zoom
+let scale=1, tx=0, ty=0;
+function apply(){ viewport.setAttribute('transform', `translate(${tx},${ty}) scale(${scale})`); }
+function zoomAt(f, cx, cy){
+  const rect = svg.getBoundingClientRect();
+  const px = (cx-rect.left), py = (cy-rect.top);
+  const s2 = Math.min(3.2, Math.max(0.6, scale*f));
+  tx = px - (px-tx)*(s2/scale); ty = py - (py-ty)*(s2/scale); scale = s2; apply();
+}
+svg.addEventListener('wheel', e=>{ e.preventDefault(); zoomAt(e.deltaY<0?1.13:0.885, e.clientX, e.clientY); }, {passive:false});
+let dragging=null;
+svg.addEventListener('pointerdown', e=>{ dragging={x:e.clientX-tx, y:e.clientY-ty, sx:e.clientX, sy:e.clientY, id:e.pointerId, captured:false}; });
+svg.addEventListener('pointermove', e=>{
+  if(!dragging) return;
+  if(!dragging.captured){
+    if(Math.hypot(e.clientX-dragging.sx, e.clientY-dragging.sy) < 5) return;
+    dragging.captured = true; try{ svg.setPointerCapture(dragging.id); }catch(_){}
+  }
+  tx=e.clientX-dragging.x; ty=e.clientY-dragging.y; apply();
+});
+svg.addEventListener('pointerup', ()=>dragging=null);
+svg.addEventListener('pointercancel', ()=>dragging=null);
+document.getElementById('zin').addEventListener('click', ()=>{ const r=svg.getBoundingClientRect(); zoomAt(1.3, r.left+r.width/2, r.top+r.height/2); });
+document.getElementById('zout').addEventListener('click', ()=>{ const r=svg.getBoundingClientRect(); zoomAt(1/1.3, r.left+r.width/2, r.top+r.height/2); });
+document.getElementById('zreset').addEventListener('click', ()=>{ scale=1; tx=0; ty=0; apply(); });
+
+// stats
+const st = DATA.stats;
+document.getElementById('stats').innerHTML =
+  `<span class="stat"><b>${st.defenses}</b> سازوکار دفاعی</span>` +
+  `<span class="stat"><b>${st.theorists}</b> نظریه‌پرداز</span>` +
+  `<span class="stat"><b>${st.poets}</b> منبع ادبی</span>` +
+  `<span class="stat"><b>${st.edges}</b> پیوند (نظری + تفسیری)</span>`;
+
+// ---------- list ----------
+const list = document.getElementById('list');
+let listHTML = '';
+LEVEL_ORDER.forEach(lv=>{
+  const arr = (byLevel[lv]||[]);
+  if(!arr.length) return;
+  listHTML += `<div class="tier-name"><span class="lg" style="width:11px;height:11px;border-radius:50%;background:${TIER_COLOR[lv]};display:inline-block"></span>${TIER_FA[lv]} (${arr.length})</div>`;
+  arr.forEach(n=>{ listHTML += `<button class="item" data-id="${n.id}">${n.fa}<small>${n.en||''}</small></button>`; });
+});
+list.innerHTML = listHTML;
+
+// ---------- selection / detail ----------
+const detail = document.getElementById('detail');
+function esc(s){ return String(s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function lvlChip(lv){ return `<span class="lvl lvl-${lv}">${TIER_FA[lv]||lv}</span>`; }
+function neighbors(id){ return DATA.edges.filter(e=>e.source===id||e.target===id); }
+function select(id){
+  const n = nodeById[id]; if(!n) return;
+  document.querySelectorAll('.item[aria-current]').forEach(b=>b.removeAttribute('aria-current'));
+  const li = list.querySelector(`[data-id="${id}"]`); if(li) li.setAttribute('aria-current','true');
+  let html = '';
+  if(n.type==='defense'){
+    html += `<h2>${esc(n.fa)}</h2><div class="en">${esc(n.en||'')}</div>${lvlChip(n.level)}`;
+    if(n.school) html += `<div class="kv"><b>مکتب:</b> ${esc(n.school)}</div>`;
+    if(n.source) html += `<div class="kv"><b>منبع تعریف:</b> ${esc(n.source)}</div>`;
+    if(n.definition) html += `<p class="def">${esc(n.definition)}</p>`;
+    if(n.signal) html += `<div class="sig"><b>نشانگر زیستی:</b> ${esc(n.signal)}</div>`;
+    if(n.verse) html += `<div class="vblock">${esc(n.verse.text)}<small>— ${esc(n.verse.poet)} · <span class="tagB">سطح B</span>خوانش تفسیری (روش‌شناسی)</small></div>`;
+  } else if(n.type==='theorist'){
+    html += `<h2>${esc(n.fa)}</h2><div class="en">${esc(n.en||'')}</div><span class="lvl lvl-other">نظریه‌پرداز</span>`;
+  } else if(n.type==='poet'){
+    html += `<h2>${esc(n.fa)}</h2><span class="lvl lvl-other" style="background:#8A6522">منبع ادبی</span>`;
+  } else if(n.type==='hub'){
+    html += `<h2>باغ معنا</h2><p class="def">مرکز نقشه: سلسله‌مراتب بلوغ دفاع‌های ویلانت (بالغ در مرکز). هر نقطه یک سازوکار است؛ حلقه‌های بیرونی‌تر دفاع‌های کم‌بلوغ‌ترند.</p>`;
+  }
+  const nb = neighbors(id);
+  if(nb.length){
+    html += `<ul class="rel">`;
+    nb.forEach(e=>{
+      const otherId = e.source===id ? e.target : e.source;
+      const o = nodeById[otherId]; if(!o) return;
+      const kind = e.relation==='interpretive' ? '<span class="tagB">B</span>تفسیر' : 'رابطهٔ نظری';
+      html += `<li>${kind} ← <a href="#" data-goto="${otherId}">${esc(o.fa)}</a></li>`;
+    });
+    html += `</ul>`;
+  }
+  html += `<p class="hint" style="margin-top:10px"><a href="index.html" style="color:var(--gold-deep)">← در کتابخانهٔ دفاع‌ها ببینید</a></p>`;
+  detail.innerHTML = html;
+  // highlight connected edges
+  edgeEls.forEach(p=>{ p.setAttribute('stroke-opacity', (p.dataset.source===id||p.dataset.target===id) ? '1' : (p.dataset.relation==='interpretive'?'0.10':'0.05')); });
+  Object.entries(nodeEls).forEach(([nid,g])=>{
+    const connected = nid===id || nb.some(e=>e.source===nid||e.target===nid);
+    g.style.opacity = connected ? '1' : '0.35';
+  });
+  detail.querySelectorAll('[data-goto]').forEach(a=>a.addEventListener('click', ev=>{ ev.preventDefault(); select(a.dataset.goto); }));
+}
+list.addEventListener('click', e=>{ const b = e.target.closest('.item'); if(b) select(b.dataset.id); });
+
+// ---------- filters ----------
+const tierBtns = [...document.querySelectorAll('[data-tier]')];
+let activeTier = 'all';
+function currentQuery(){ return (document.getElementById('q').value||'').trim().toLowerCase(); }
+function applyFilters(){
+  const q = currentQuery();
+  const showInterp = document.getElementById('relInterpretive').checked;
+  const showTheor = document.getElementById('relTheoretical').checked;
+  edgeEls.forEach(p=>{ p.style.display = (p.dataset.relation==='interpretive'?showInterp:showTheor) ? '' : 'none'; });
+  Object.entries(nodeEls).forEach(([id,g])=>{
+    const n = nodeById[id]; if(!n) return;
+    let show = true;
+    if(n.type==='defense' && activeTier!=='all') show = n.level===activeTier;
+    if(q){ const hay = ((n.fa||'')+' '+(n.en||'')+' '+(n.source||'')).toLowerCase(); show = show && hay.includes(q); }
+    g.style.display = show ? '' : 'none';
+    g.style.opacity = '';
+  });
+  list.querySelectorAll('.item').forEach(b=>{
+    const n = nodeById[b.dataset.id]; if(!n) return;
+    let show = activeTier==='all' || n.level===activeTier;
+    if(q) show = show && ((n.fa||'')+' '+(n.en||'')).toLowerCase().includes(q);
+    b.style.display = show ? '' : 'none';
+  });
+}
+tierBtns.forEach(b=>b.addEventListener('click', ()=>{ activeTier=b.dataset.tier; tierBtns.forEach(x=>x.setAttribute('aria-pressed', String(x===b))); applyFilters(); }));
+document.getElementById('q').addEventListener('input', applyFilters);
+document.getElementById('relInterpretive').addEventListener('change', applyFilters);
+document.getElementById('relTheoretical').addEventListener('change', applyFilters);
+applyFilters();
+})();
+</script>
+</body>
+</html>

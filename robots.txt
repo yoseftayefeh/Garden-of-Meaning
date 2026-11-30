@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yoseftayefeh.github.io/Garden-of-Meaning/sitemap.xml
