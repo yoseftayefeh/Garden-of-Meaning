@@ -1,6 +1,6 @@
 # باغ معنا ۲.۱ — «Persian Botanical Academic» (شاخهٔ توسعه — نه main)
 
-تاریخ: ۲۰۲۵-۱۱-۳۰ · شاخه: `2.1-botanical-academic` · شاخهٔ پشتیبان: `backup/main-pre-2.1`
+تاریخ: ۲۰۲۶-۱۱-۳۰ · شاخه: `2.1-botanical-academic` · شاخهٔ پشتیبان: `backup/main-pre-2.1`
 **این تغییرات هنوز روی production منتشر نشده‌اند؛ انتشار فقط با merge شاخه به main با اجازهٔ شما انجام می‌شود.**
 
 ## افزوده شد
