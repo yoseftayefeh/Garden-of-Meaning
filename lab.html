@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>آزمایشگاه یادگیری | باغ معنا</title>
+<meta name="description" content="تمرین‌های تعاملی شناسایی سازوکارهای دفاعی: سناریوهای فرضی، مقایسهٔ مفاهیم مشابه و خوانش نزدیک شعر — با بازخورد توضیحی و ذکر محدودیت‌ها. آموزشی، نه تشخیصی.">
+<link rel="canonical" href="https://yoseftayefeh.github.io/Garden-of-Meaning/lab.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="باغ معنا">
+<meta property="og:title" content="آزمایشگاه یادگیری | باغ معنا">
+<meta property="og:description" content="سه تمرین تعاملی: شناسایی دفاع، تمایز مفاهیم مشابه، خوانش نزدیک — با بازخورد علمی.">
+<meta property="og:url" content="https://yoseftayefeh.github.io/Garden-of-Meaning/lab.html">
+<meta property="og:image" content="https://yoseftayefeh.github.io/Garden-of-Meaning/og-image.png">
+<meta property="og:locale" content="fa_IR">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<style>
+@font-face{font-family:"Vazirmatn";src:url("fonts/vazirmatn.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Estedad";src:url("fonts/estedad.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Noto Naskh Arabic";src:url("fonts/notonaskh.ttf") format("truetype");font-weight:400 700;font-display:swap}
+:root{--forest:#263D32;--deep:#1C2B24;--cream:#F5EBD8;--surface:#FBF6EA;--card:#FFFDF2;--earth:#A87952;--sage:#A6AD8B;--sage-soft:#E6EDE5;--rose:#B9A0A0;--gold:#B18A51;--gold-bright:#D5AE62;--gold-deep:#8A6522;--burgundy:#78464A;--charcoal:#30332F;--ink:#2A322B;--ink-soft:#3F4B41;--muted:#55614F;--line:#DCD3BE;--line-soft:#E7E0CD;--ok:#2E5D43;--bad:#A63F1F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Vazirmatn","Estedad",Tahoma,system-ui,sans-serif;line-height:2.02;font-size:16.5px}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header{background:var(--forest);color:#F5EBD8;position:sticky;top:0;z-index:50;box-shadow:0 2px 14px rgba(0,0,0,.3)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-family:"Estedad";font-weight:800;font-size:19px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#DCE4D6;text-decoration:none;font-size:13px;padding:8px 12px;border-radius:999px;border:1px solid transparent;transition:.2s}
+nav a:hover,nav a[aria-current="page"]{background:#31493e;border-color:#B18A5166;color:#F4EDDA}
+.hero{background:radial-gradient(700px 320px at 50% -60px,#35503f88,transparent),var(--forest);color:#F5EBD8;padding:40px 0 34px;border-bottom:4px solid var(--gold-bright)}
+.eyebrow{color:var(--gold-bright);font-size:12px;font-weight:700;margin:0 0 8px}
+h1{font-family:"Estedad";font-size:clamp(1.5rem,4vw,2.2rem);margin:0 0 12px;line-height:1.55}
+.lead{color:#D3DCC8;margin:0;max-width:66ch;font-size:.98rem}
+.progress{margin-top:18px;display:flex;align-items:center;gap:14px}
+.pbar{flex:1;height:10px;background:#31493e;border-radius:999px;overflow:hidden}
+.pfill{height:100%;width:0%;background:linear-gradient(90deg,var(--gold-bright),var(--gold));transition:width .4s}
+.pcount{font-size:.85rem;color:#D3DCC8;white-space:nowrap}
+.disclaimer{background:#F6EFE2;border:1px dashed var(--earth);border-radius:14px;padding:12px 16px;font-size:.86rem;margin:22px 0 0;color:#4A4030}
+main{padding:8px 0 60px}
+.exercise{background:var(--card);border:1px solid var(--line-soft);border-radius:20px;padding:22px;margin:22px 0;box-shadow:0 12px 34px -26px rgba(38,61,50,.6)}
+.ex-num{font-family:"Estedad";font-size:.78rem;color:var(--muted);letter-spacing:.3px}
+.exercise h2{font-family:"Estedad";font-size:1.18rem;color:var(--forest);margin:4px 0 10px}
+.scenario{background:var(--sage-soft);border:1px solid #CBD6C0;border-radius:14px;padding:14px 16px;font-size:.97rem;margin:10px 0 14px}
+.verse{font-family:"Noto Naskh Arabic","Vazirmatn";background:#223328;color:#F5EBD8;border-radius:12px;padding:14px 18px;font-size:1.02rem;margin:10px 0}
+.verse small{display:block;font-family:"Vazirmatn";color:#A6AD8B;font-size:.7rem;margin-top:8px}
+.options{display:grid;gap:10px;margin:12px 0}
+.opt{text-align:right;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;font-family:inherit;font-size:.94rem;cursor:pointer;transition:.18s;color:var(--ink)}
+.opt:hover{border-color:var(--gold);transform:translateY(-1px)}
+.opt:focus-visible{outline:3px solid var(--gold-bright);outline-offset:2px}
+.opt.correct{border-color:var(--ok);background:#E7EFE7;font-weight:800}
+.opt.wrong{border-color:var(--bad);background:#F6E3D9}
+.feedback{border-radius:14px;padding:14px 16px;font-size:.9rem;margin-top:12px;display:none}
+.feedback.show{display:block}
+.feedback.ok{background:#E7EFE7;border:1px solid #9DBF9F}
+.feedback.no{background:#F6E3D9;border:1px solid #D8A08A}
+.feedback h3{font-size:.92rem;margin:0 0 6px;font-family:"Estedad"}
+.feedback ul{margin:8px 0;padding-right:1.3em}
+.ref{font-size:.78rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:10px}
+.lvltag{display:inline-block;background:#8A6522;color:#FFF8E2;border-radius:6px;font-size:.68rem;padding:1px 8px;font-weight:800;vertical-align:2px}
+.result{background:var(--deep);color:#F5EBD8;border-radius:18px;padding:22px;text-align:center;display:none;margin-bottom:8px}
+.result.show{display:block}
+.result b{color:var(--gold-bright);font-size:1.6rem;font-family:"Estedad"}
+.btn{background:var(--forest);color:#F5EBD8;border:0;border-radius:999px;padding:11px 26px;font-family:inherit;font-size:.92rem;font-weight:700;cursor:pointer;margin-top:10px}
+.btn:hover{background:#31493e}
+footer{background:var(--deep);color:#B9C6B4;padding:26px 0;font-size:.85rem}
+footer a{color:var(--gold-bright);text-decoration:none}
+:focus-visible{outline:3px solid var(--gold-bright);outline-offset:2px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer,.btn{display:none!important}.exercise{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <svg width="34" height="34" viewBox="0 0 72 72" fill="none" aria-hidden="true"><path d="M36 6C52 18 62 34 62 46a26 26 0 0 1-52 0C10 34 20 18 36 6Z" fill="#2E5D43" stroke="#D5AE62" stroke-width="3" stroke-linejoin="round"/><path d="M36 16v42M36 40c-8-2-13-8-14-16M36 48c8-2 13-8 14-16" stroke="#D5AE62" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+      باغ معنا
+    </a>
+    <nav aria-label="ناوبری اصلی">
+      <a href="index.html">خانه</a>
+      <a href="index.html#library">دانشنامه</a>
+      <a href="knowledge-map.html">نقشهٔ دانش</a>
+      <a href="lab.html" aria-current="page">آزمایشگاه</a>
+      <a href="philosophy.html">فلسفه و معنا</a>
+      <a href="methodology.html">روش‌شناسی</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">آزمایشگاه یادگیری — باغ معنا</p>
+    <h1>یادگیری فعال: تست نکن، بفهم</h1>
+    <p class="lead">سه تمرین کوتاه؛ هر پاسخ با توضیح «چرا درست است و چرا بقیه کمتر مناسب‌اند» برگشت داده می‌شود. همهٔ سناریوها فرضی و آموزشی‌اند.</p>
+    <div class="progress" aria-hidden="true"><div class="pbar"><div class="pfill" id="pfill"></div></div><span class="pcount" id="pcount">۰ از ۳ پاسخ داده شد</span></div>
+    <div class="disclaimer" role="note">⚠️ این تمرین‌ها تشخیص روان‌شناختی یا روان‌پزشکی نیستند و برای ارزیابی بالینی طراحی نشده‌اند. اگر حال‌تان تحمل‌ناپذیر است یا افکار خودآزاری دارید، فوراً با خط بحران تماس بگیرید (ایران: اورژانس اجتماعی <strong>۱۲۳</strong> یا <strong>۱۱۵</strong>؛ خارج از ایران: خط بحران محلی کشور خودتان).</div>
+  </div>
+</section>
+
+<main class="wrap">
+
+<!-- ======== تمرین ۱ ======== -->
+<section class="exercise" id="ex1" data-answer="b">
+  <div class="ex-num">تمرین ۱ از ۳ · شناسایی سازوکار دفاعی</div>
+  <h2>سناریوی فرضی: «می‌گوید از من متنفر است»</h2>
+  <div class="scenario">فرض کنید فردی احساس غیرقابل‌تحملِ پرخاشگری و خشم نسبت به همکارش دارد و به‌طور مداوم و بدون شواهد معتبر می‌گوید: «او از من متنفر است و هر فرصتی پیدا کند مرا نابود می‌کند.» — احتمالِ کدام سازوکار دفاعی بیشتر است؟</div>
+  <div class="options" role="group" aria-label="گزینه‌ها">
+    <button class="opt" data-key="a">الف) انکار — نادیده‌گرفتنِ آگاهانهٔ واقعیتِ بیرون</button>
+    <button class="opt" data-key="b">ب) فرافکنی — نسبت‌دادنِ احساسِ غیرقابل‌پذیرشِ خود به دیگری</button>
+    <button class="opt" data-key="c">ج) همانندسازی با پرخاشگر — درونی‌کردنِ ویژگی‌های منبع تهدید</button>
+    <button class="opt" data-key="d">د) دوپره‌سازی — دیدنِ یکسره خوب / یکسره بد بدون میانه</button>
+  </div>
+  <div class="feedback ok" data-for="correct">
+    <h3>✅ درست است — ب) فرافکنی (Projection)</h3>
+    <p>هستهٔ فرافکنی این است: <strong>احساسی که من تحمل نمی‌کنم، «مالِ دیگری» ادعا شود.</strong> فرد به‌جای «من از او خشمگینم» می‌گوید «او از من متنفر است». فروید این مفهوم را در تحلیل مورد اشِربر (۱۹۱۱) و آثار ۱۹۱۵ به بعد پرورش داد؛ ویلانت (۱۹۷۷) آن را در رده‌های کمتر بالغِ سلسله‌مراتب دفاع‌ها قرار می‌دهد.</p>
+    <ul>
+      <li><strong>چرا الف (انکار) درست نیست:</strong> انکار یعنی نادیدنِ یک واقعیتِ بیرونیِ دردناک (مثل بیماری)؛ اینجا واقعیتی بیرونی انکار نمی‌شود، بلکه احساسِ درونیِ خود نسبت‌داده می‌شود.</li>
+      <li><strong>چرا ج (همانندسازی با پرخاشگر) درست نیست:</strong> آنجا فرد ویژگی‌های کسی را که از او می‌ترسد <em>درون</em> می‌گیرد (مثلاً شاگرد تنبیهی، تحقیرکنندهٔ دیگران می‌شود)؛ نه احساسِ خود را <em>بیرون</em> نسبت می‌دهد.</li>
+      <li><strong>چرا د (دوپره‌سازی) درست نیست:</strong> دوپره‌سازی تقسیمِ مطلقِ تصویرهاست («او یا فرشته است یا شیطان»)، بی‌آنکه لزوماً احساسِ خود به دیگری نسبت داده شود.</li>
+    </ul>
+    <div class="ref">منابع: Freud (1911); Vaillant (1977) — <em>Adaptation to Life</em> · <a href="knowledge-map.html?select=d13">این دفاع در نقشهٔ دانش ←</a><br>محدودیت: سناریوی آموزشیِ ساده‌سازی‌شده است؛ در بالین، همین الگو می‌تواند از یک سبکِ نابالغ تا بخشی از اختلال‌های طیف باشد و قضاوت را فقط متخصص بالینی انجام می‌دهد.</div>
+  </div>
+  <div class="feedback no" data-for="wrong">
+    <h3>✗ این گزینه کمتر مناسب است</h3>
+    <p>کلیدِ حل: <strong>«احساسِ خودِ من + ادعای اینکه مالِ دیگری است» = فرافکنی.</strong> انکار، واقعیتِ بیرون را محو می‌کند؛ همانندسازی با پرخاشگر، ویژگیِ دیگری را درون می‌گیرد؛ دوپره‌سازی، تصویر را تقسیم می‌کند. هیچ‌کدام «نسبت‌دادنِ احساسِ خود به دیگری» نیستند.</p>
+    <div class="ref">منابع: Freud (1911, 1915); Vaillant (1977) · <a href="knowledge-map.html?select=d13">این دفاع در نقشهٔ دانش ←</a><br>محدودیت: پاسخ «درست» یعنی «در این سناریوی فرضی محتمل‌ترین است» — نه تشخیصِ فرد واقعی.</div>
+  </div>
+</section>
+
+<!-- ======== تمرین ۲ ======== -->
+<section class="exercise" id="ex2" data-answer="a">
+  <div class="ex-num">تمرین ۲ از ۳ · تمایز مفاهیم مشابه</div>
+  <h2>فرقِ «فرونشانی آگاهانه» با «سرکوب» دقیقاً چیست؟</h2>
+  <div class="scenario">فرض کنید قبل از یک ارائهٔ مهم، تصمیمِ آگاهانه و موقتی می‌گیرید که «نگرانی دربارهٔ نتیجه را فعلاً کنار بگذارم و بعد از جلسه به آن فکر کنم». این دقیقاً کدام است؟</div>
+  <div class="options" role="group" aria-label="گزینه‌ها">
+    <button class="opt" data-key="a">الف) فرونشانی آگاهانه (Conscious Suppression) — تصمیم ارادی و بازگشت‌پذیر</button>
+    <button class="opt" data-key="b">ب) سرکوب (Repression) — راندنِ ناخودآگاهِ محتوا از آگاهی</button>
+    <button class="opt" data-key="c">ج) عزل عاطفه (Isolation of Affect) — جداکردنِ احساس از فکر</button>
+    <button class="opt" data-key="d">د) انکار (Denial) — انکارِ وجودِ مشکل اساساً</button>
+  </div>
+  <div class="feedback ok" data-for="correct">
+    <h3>✅ درست است — الف) فرونشانی آگاهانه</h3>
+    <p>ویلانت (۱۹۹۲) این دفاع را «عمدی، انتخابی و بازگشت‌پذیر» تعریف می‌کند: من <em>می‌دانم</em> چه چیزی را کنار می‌گذارم و <em>می‌توانم</em> به آن برگردم. سرکوبِ فرویدی (۱۹۱۵) فرآیندی <strong>ناخودآگاه</strong> است — فرد حتی خبر ندارد چیزی را «فراموش کرده» است. همین مرزِ «آگاهانه/ناخودآگاه» معیار تمایز این دو است.</p>
+    <ul>
+      <li><strong>چرا ب درست نیست:</strong> سرکوب، ارادهٔ آگاهانه ندارد؛ رازِ آن همین است که نمی‌دانی داری از چه فرار می‌کنی.</li>
+      <li><strong>چرا ج درست نیست:</strong> عزل عاطفه یعنی «واقعهٔ دردناک را با تمام جزئیات یادت می‌آید ولی هیچ احساسی همراهش نیست» — جداکردن عاطفه، نه حذفِ موقتِ آگاهی.</li>
+      <li><strong>چرا د درست نیست:</strong> انکار یعنی «مشکلی وجود ندارد» — شما مشکل را دیدید و آگاهانه به تعویق انداختیدش.</li>
+    </ul>
+    <div class="ref">منابع: Freud (1915); Vaillant (1977, ۱۹۹۲) · پژوهش‌های Wegner و همکاران (۱۹۸۷) دربارهٔ «اثر خرس سفید» نشان می‌دهد تلاش ارادی برای حذف فکر می‌تواند نتیجهٔ معکوس بدهد — فرونشانی موفق، «تعویق» است نه «سرکوبی». <a href="knowledge-map.html?select=d43">d43 در نقشه ←</a> · <a href="knowledge-map.html?select=d26">d26 در نقشه ←</a></div>
+  </div>
+  <div class="feedback no" data-for="wrong">
+    <h3>✗ این گزینه دقیق نیست</h3>
+    <p>آزمایش ساده: <strong>«آیا فرد می‌داند چه چیزی را کنار گذاشته و می‌تواند به آن برگردد؟»</strong> — اگر بله: فرونشانی آگاهانه (بالغ). اگر نه و حتی یادش نمی‌آید که چیزی را فراموش کرده: سرکوب (نابالغ/عصبی). عزل عاطفه احساس را جدا می‌کند نه محتوا را؛ انکار واقعیت را محو می‌کند.</p>
+    <div class="ref">منابع: Freud (1915); Vaillant (1977, ۱۹۹۲); Wegner et al. (1987) · <a href="knowledge-map.html?select=d43">d43 ←</a></div>
+  </div>
+</section>
+
+<!-- ======== تمرین ۳ ======== -->
+<section class="exercise" id="ex3" data-answer="a">
+  <div class="ex-num">تمرین ۳ از ۳ · خوانش نزدیک (لفظ ← معنا ← روان)</div>
+  <h2>این بیت را چگونه با ادبیاتِ دفاع‌های بالغ می‌خوانی؟</h2>
+  <div class="verse">رسید مژده که ایام غم نخواهد ماند / چنان نماند چنین نیز هم نخواهد ماند<small>حافظ، غزل ۱۷۹ (چاپ قزوینی–غنی) — نمونه‌ای از خوانش تفسیری این سایت</small></div>
+  <div class="scenario">کدام خوانش با چارچوب این سایت سازگارتر است؟</div>
+  <div class="options" role="group" aria-label="گزینه‌ها">
+    <button class="opt" data-key="a">الف) <span class="lvltag">سطح B</span> «پیش‌بینی/فرونشانی آگاهانهٔ بالغ»: امیدِ آگاهانه بدون انکارِ رنجِ اکنون</button>
+    <button class="opt" data-key="b">ب) «تشخیص بالینیِ افسردگیِ حافظ» بر اساس همین بیت</button>
+    <button class="opt" data-key="c">ج) «انکار واقعیت»: حافظ رنج را اصلاً نمی‌بیند</button>
+    <button class="opt" data-key="d">د) هیچ خوانش روان‌شناختی‌ای از شعر ممکن نیست</button>
+  </div>
+  <div class="feedback ok" data-for="correct">
+    <h3>✅ درست است — الف، با برچسب سطح B</h3>
+    <p>بیت تصریح می‌کند که رنجِ اکنون <em>واقعی و حاضر</em> است («ایام غم») و در عین حال آن را به زمان می‌سپارد — سازگار با دفاع‌های <strong>بالغِ</strong> «پیش‌بینی» و «فرونشانی آگاهانه» (که در بیتِ قبلش «غم مخور» تکرار قاطعیت روایت‌گر را می‌بینیم). این یک <strong>خوانش تفسیری (سطح B)</strong> است؛ خوانش‌های زیبایی‌شناسانه و عرفانی هم معتبرند و هیچ‌کدام «تشخیص» نیستند.</p>
+    <ul>
+      <li><strong>چرا ب نادرست است:</strong> شعر، سابقهٔ پزشکی نیست؛ نه از متن می‌توان تشخیص افسردگی داد و نه از تشخیص می‌توان متن را معنا کرد.</li>
+      <li><strong>چرا ج نادرست است:</strong> انکار یعنی نادیدن رنج؛ اینجا رنج صریحاً نام برده و به رسمیت شناخته شده — دقیقاً ضدّ انکار.</li>
+      <li><strong>چرا د افراطی است:</strong> چشم‌پوشی کامل از لایهٔ روان، همان‌قدر تقلیل‌گراست که تقلیل کاملِ شعر به روان‌شناسی.</li>
+    </ul>
+    <div class="ref">منابع: حافظ، غزل ۱۷۹؛ Vaillant (1977)؛ چارچوب A/B/C در <a href="methodology.html">روش‌شناسی</a> · <a href="knowledge-map.html?select=d43">فرونشانی آگاهانه (d43) ←</a> · <a href="knowledge-map.html?select=d40">پیش‌بینی (d40) ←</a><br>محدودیت: انتساب و معنای غزل باید با چاپ مرجع کنترل شود؛ این تمرین فقط نمونه‌ای از <em>شیوهٔ خوانش</em> است.</div>
+  </div>
+  <div class="feedback no" data-for="wrong">
+    <h3>✗ این خوانش با منطق چارچوب سازگار نیست</h3>
+    <p>یادآوری‌ها: (۱) هیچ خوانشی «تشخیص» نیست؛ (۲) سطح B یعنی محتمل و با امکان خوانش بدیل؛ (۳) انکار = نادیدن، ولی بیت رنج را نام می‌برد؛ (۴) خودداری از هر خوانش روان‌شناختی هم تقلیل است، نه بی‌طرفی.</p>
+    <div class="ref">چارچوب A/B/C: <a href="methodology.html">روش‌شناسی ←</a> · <a href="knowledge-map.html?select=d43">d43 ←</a></div>
+  </div>
+</section>
+
+<div class="result" id="result" role="status">
+  <p style="margin:0 0 4px;color:#D3DCC8">نتیجهٔ آزمایشگاه</p>
+  <b><span id="score">۰</span> از ۳</b>
+  <p style="margin:8px auto 0;max-width:52ch;color:#C8D2BE;font-size:.92rem" id="verdict"></p>
+  <button class="btn" id="reset">تلاش دوباره</button>
+</div>
+
+<p class="disclaimer" style="margin-top:0">منابع اختصاصی این تمرین‌ها در کارت هر تمرین آمده است. اگر جایی دیدید ارجاعی ناقص است، با <a href="https://www.instagram.com/yosef_tyfh" style="color:var(--gold-deep)">@yosef_tyfh</a> در میان بگذارید — محتوای علمی باید قابل‌پیگیری باشد.</p>
+
+</main>
+<footer>
+  <div class="wrap">باغ معنا — آزمایشگاه یادگیری. محتوای آموزشی است و جایگزین مشاورهٔ متخصص نیست. · <a href="index.html">خانه</a> · <a href="methodology.html">روش‌شناسی</a> · <a href="philosophy.html">فلسفه و معنا</a></div>
+</footer>
+
+<script>
+(function(){
+  const exercises=[...document.querySelectorAll('.exercise')];
+  const pfill=document.getElementById('pfill'), pcount=document.getElementById('pcount');
+  const result=document.getElementById('result'), scoreEl=document.getElementById('score'), verdict=document.getElementById('verdict');
+  const state=new Map();
+  function fa(n){return ["۰","۱","۲","۳"][n];}
+  function update(){
+    const answered=state.size;
+    pfill.style.width=(answered/exercises.length*100)+'%';
+    pcount.textContent=fa(answered)+' از ۳ پاسخ داده شد';
+    if(answered===exercises.length){
+      const good=[...state.values()].filter(Boolean).length;
+      scoreEl.textContent=fa(good);
+      verdict.textContent = good===3 ? 'عالی! هم شناسایی می‌کنی، هم تمایز می‌فهمی، هم با احتیاط می‌خوانی.'
+        : good===2 ? 'خوب است — کارت‌های بازخورد را دوباره بخوان و به مرز «آگاهانه/ناخودآگاه» دقت کن.'
+        : 'اشکال ندارد — این تمرین‌ها برای یادگیری‌اند. کارت‌های بازخورد را با دقت بخوان و دوباره تلاش کن.';
+      result.classList.add('show');
+    } else { result.classList.remove('show'); }
+  }
+  exercises.forEach(ex=>{
+    const correct=ex.dataset.answer;
+    const opts=[...ex.querySelectorAll('.opt')];
+    const ok=ex.querySelector('.feedback.ok'), no=ex.querySelector('.feedback.no');
+    opts.forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        if(state.has(ex.id)) return; // قفل پس از اولین پاسخ
+        const good = btn.dataset.key===correct;
+        state.set(ex.id, good);
+        btn.classList.add(good?'correct':'wrong');
+        ex.querySelector('.opt[data-key="'+correct+'"]').classList.add('correct');
+        (good?ok:no).classList.add('show');
+        opts.forEach(o=>{o.disabled=true;});
+        update();
+      });
+    });
+  });
+  document.getElementById('reset').addEventListener('click', ()=>{
+    state.clear();
+    exercises.forEach(ex=>{
+      ex.querySelectorAll('.opt').forEach(o=>{o.classList.remove('correct','wrong');o.disabled=false;});
+      ex.querySelectorAll('.feedback').forEach(f=>f.classList.remove('show'));
+    });
+    window.scrollTo({top:0,behavior:'smooth'});
+    update();
+  });
+})();
+</script>
+</body>
+</html>

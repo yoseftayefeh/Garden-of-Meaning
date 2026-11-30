@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جست‌وجو | باغ معنا</title>
+<meta name="description" content="جست‌وجوی یکپارچه در دانشنامهٔ سازوکارهای دفاعی، شاهدهای ادبی، فلسفه و معنا و صفحات باغ معنا — با پشتیبانی از ی/ي و ک/ك و نیم‌فاصله.">
+<link rel="canonical" href="https://yoseftayefeh.github.io/Garden-of-Meaning/search.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="باغ معنا">
+<meta property="og:title" content="جست‌وجو | باغ معنا">
+<meta property="og:description" content="جست‌وجوی فارسی‌آگاه در ۴۷ سازوکار دفاعی، ادبیات، فلسفه و معنا.">
+<meta property="og:url" content="https://yoseftayefeh.github.io/Garden-of-Meaning/search.html">
+<meta property="og:image" content="https://yoseftayefeh.github.io/Garden-of-Meaning/og-image.png">
+<meta property="og:locale" content="fa_IR">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<style>
+@font-face{font-family:"Vazirmatn";src:url("fonts/vazirmatn.ttf") format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Estedad";src:url("fonts/estedad.ttf") format("truetype");font-weight:100 900;font-display:swap}
+:root{--forest:#263D32;--deep:#1C2B24;--cream:#F5EBD8;--surface:#FBF6EA;--card:#FFFDF2;--earth:#A87952;--sage:#A6AD8B;--gold:#B18A51;--gold-bright:#D5AE62;--gold-deep:#8A6522;--burgundy:#78464A;--ink:#2A322B;--muted:#55614F;--line:#DCD3BE;--line-soft:#E7E0CD}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Vazirmatn","Estedad",Tahoma,system-ui,sans-serif;line-height:1.95;font-size:16px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header{background:var(--forest);color:#F5EBD8;position:sticky;top:0;z-index:50}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-family:"Estedad";font-weight:800;font-size:19px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#DCE4D6;text-decoration:none;font-size:13px;padding:8px 12px;border-radius:999px;border:1px solid transparent;transition:.2s}
+nav a:hover,nav a[aria-current="page"]{background:#31493e;border-color:#B18A5166;color:#F4EDDA}
+.hero{background:var(--forest);color:#F5EBD8;padding:34px 0 30px;border-bottom:4px solid var(--gold-bright)}
+.eyebrow{color:var(--gold-bright);font-size:12px;font-weight:700;margin:0 0 8px}
+h1{font-family:"Estedad";font-size:clamp(1.4rem,3.6vw,2rem);margin:0 0 6px}
+.hero p{color:#D3DCC8;margin:0;font-size:.92rem;max-width:70ch}
+.hint{font-size:.78rem;color:#A6AD8B;margin-top:10px}
+.qbox{margin:22px 0 6px;position:relative}
+.qbox input{width:100%;height:60px;border-radius:18px;border:2px solid var(--line);background:var(--card);padding:0 60px 0 20px;font-family:inherit;font-size:1.15rem;color:var(--ink)}
+.qbox input:focus{outline:3px solid var(--gold-bright);border-color:var(--gold)}
+.qbox svg{position:absolute;right:18px;top:18px;opacity:.55}
+.clear{position:absolute;left:12px;top:12px;height:36px;width:36px;border-radius:10px;border:0;background:var(--sage,#A6AD8B)22;color:var(--muted);font-size:1.2rem;cursor:pointer}
+.clear:hover{background:#0001}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 6px}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:7px 16px;font-family:inherit;font-size:.86rem;cursor:pointer;transition:.15s;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--forest);color:#F5EBD8;border-color:var(--forest)}
+.count{font-size:.84rem;color:var(--muted);margin:4px 2px 12px}
+.results{display:grid;gap:12px;padding-bottom:56px}
+.res{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line-soft);border-radius:16px;padding:13px 16px;text-decoration:none;color:var(--ink);transition:.15s;box-shadow:0 8px 24px -20px rgba(38,61,50,.6)}
+.res:hover{transform:translateY(-2px);border-color:var(--gold)}
+.res:focus-visible{outline:3px solid var(--gold-bright)}
+.badge{flex:0 0 auto;border-radius:8px;font-size:.68rem;font-weight:800;padding:4px 10px;margin-top:4px;color:#FFF}
+.b-psy{background:#2E5D43}.b-lit{background:#8A6522}.b-phil{background:#78464A}.b-page{background:#3A5B86}
+.res h2{font-family:"Estedad";font-size:.98rem;margin:0 0 2px;color:var(--forest)}
+.res .en{font-size:.75rem;color:var(--muted);direction:ltr;text-align:right}
+.res p{margin:6px 0 0;font-size:.85rem;color:var(--ink-soft,#3F4B41);max-width:none}
+.res .go{font-size:.78rem;color:var(--gold-deep);font-weight:800}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:34px 22px;text-align:center;color:var(--muted)}
+.empty b{color:var(--forest)}
+mark{background:#F3E3B0;border-radius:4px;padding:0 2px}
+footer{background:var(--deep);color:#B9C6B4;padding:24px 0;font-size:.85rem}
+footer a{color:var(--gold-bright);text-decoration:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{header,footer,.qbox,.filters{display:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <svg width="34" height="34" viewBox="0 0 72 72" fill="none" aria-hidden="true"><path d="M36 6C52 18 62 34 62 46a26 26 0 0 1-52 0C10 34 20 18 36 6Z" fill="#2E5D43" stroke="#D5AE62" stroke-width="3" stroke-linejoin="round"/><path d="M36 16v42M36 40c-8-2-13-8-14-16M36 48c8-2 13-8 14-16" stroke="#D5AE62" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+      باغ معنا
+    </a>
+    <nav aria-label="ناوبری اصلی">
+      <a href="index.html">خانه</a>
+      <a href="index.html#library">دانشنامه</a>
+      <a href="knowledge-map.html">نقشهٔ دانش</a>
+      <a href="lab.html">آزمایشگاه</a>
+      <a href="philosophy.html">فلسفه و معنا</a>
+      <a href="methodology.html">روش‌شناسی</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">جست‌وجوی یکپارچه — باغ معنا</p>
+    <h1>هر ریشه، هر شاخه، یک جست‌وجو</h1>
+    <p>در ۴۷ سازوکار دفاعی، شاهدهای ادبی، تم‌های فلسفه و معنا و صفحات سایت بگردید.</p>
+    <p class="hint">نویسه‌های عربی و فارسی یکی حساب می‌شوند: «ي» = «ی»، «ك» = «ک»؛ نیم‌فاصله نادیده گرفته می‌شود؛ فارسی و انگلیسی هر دو پشتیبانی می‌شوند (مثلاً «فرافکنی» یا «projection»).</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="qbox">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+    <input id="q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="مثلاً: فرافکنی، سرکوب، حافظ، معنا، projection…" aria-label="عبارت جست‌وجو" autofocus>
+    <button class="clear" id="clear" aria-label="پاک‌کردن">×</button>
+  </div>
+  <div class="filters" role="group" aria-label="فیلتر دسته">
+    <button class="chip" data-f="all" aria-pressed="true">همه</button>
+    <button class="chip" data-f="psy" aria-pressed="false">روان‌شناسی</button>
+    <button class="chip" data-f="lit" aria-pressed="false">ادبیات</button>
+    <button class="chip" data-f="phil" aria-pressed="false">فلسفه و معنا</button>
+    <button class="chip" data-f="page" aria-pressed="false">صفحات سایت</button>
+  </div>
+  <div class="count" id="count" aria-live="polite"></div>
+  <div class="results" id="results"></div>
+</div>
+
+<footer>
+  <div class="wrap">باغ معنا — جست‌وجوی فارسی‌آگاه. محتوای سایت آموزشی است و جایگزین مشاورهٔ متخصص نیست. · <a href="index.html">خانه</a> · <a href="methodology.html">روش‌شناسی</a></div>
+</footer>
+
+<script id="search-index" type="application/json">[{"cat": "psy", "title": "انکار در عمل", "en": "Denial in action", "snippet": "پذیرفتن یک واقعیت به زبان، اما رفتار کردن برخلاف آن. فرد «می‌داند»، اما طوری زندگی می‌کند که انگار نمی‌داند.", "tags": "آنا فروید (۱۹۳۶)؛ ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d1"}, {"cat": "lit", "title": "سعدی، گلستان", "en": "", "snippet": "«عالم بی‌عمل به درخت بی‌ثمر ماند.» — خوانش تفسیری (سطح B) با برچسب «انکار در عمل»", "tags": "شعر، شاهد شعری، انکار در عمل", "link": "knowledge-map.html?select=d1"}, {"cat": "psy", "title": "انکار", "en": "Denial", "snippet": "نادیده گرفتن واقعیتی دردناک از جهان بیرون، با آن‌که شواهدش آشکار است؛ فرد «می‌بیند ولی نمی‌بیند». در کوتاه‌مدت از فروپاشی محافظت می‌کند، اما در درازمد", "tags": "فروید (۱۹۱۷، Verleugnung)؛ ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d2"}, {"cat": "lit", "title": "ضرب‌المثل فارسی", "en": "", "snippet": "«شتر دیدی، ندیدی.» — خوانش تفسیری (سطح B) با برچسب «انکار»", "tags": "شعر، شاهد شعری، انکار", "link": "knowledge-map.html?select=d2"}, {"cat": "psy", "title": "ارزش‌کاهی", "en": "Devaluation", "snippet": "کم‌ارزش شمردن خود یا دیگری تا نیاز یا دلبستگی به او بی‌معنا شود. معمولاً درست پس از آرمانی‌سازی می‌آید.", "tags": "ملانی کلاین؛ کرنبرگ (۱۹۷۵)", "link": "knowledge-map.html?select=d3"}, {"cat": "psy", "title": "بزرگ‌پنداری / همه‌توانی", "en": "Grandiosity / Omnipotence", "snippet": "باور به قدرت، اهمیت یا مصونیت بی‌حد برای جبران احساس ناتوانی یا کوچکی.", "tags": "کوهوت (۱۹۷۱)؛ کرنبرگ (۱۹۷۵)", "link": "knowledge-map.html?select=d4"}, {"cat": "lit", "title": "مولانا، دیوان شمس", "en": "", "snippet": "«ما ز بالاییم و بالا می‌رویم / ما ز دریاییم و دریا می‌رویم» — خوانش تفسیری (سطح B) با برچسب «بزرگ‌پنداری / همه‌توانی»", "tags": "شعر، شاهد شعری، بزرگ‌پنداری / همه‌توانی", "link": "knowledge-map.html?select=d4"}, {"cat": "psy", "title": "آرمانی‌سازی", "en": "Idealization", "snippet": "نسبت دادن کمال مطلق و ویژگی‌های اغراق‌آمیز مثبت به دیگری یا خود. فروید عاشق شدن را با «فرابرآوردِ جنسی» معشوق همراه دانست: عاشق، معشوق را از دریچهٔ آر", "tags": "فروید (۱۹۱۴)؛ کوهوت؛ کرنبرگ", "link": "knowledge-map.html?select=d5"}, {"cat": "lit", "title": "مولانا، دیوان شمس", "en": "", "snippet": "«مرده بدم زنده شدم گریه بدم خنده شدم / دولت عشق آمد و من دولت پاینده شدم» — خوانش تفسیری (سطح B) با برچسب «آرمانی‌سازی»", "tags": "شعر، شاهد شعری، آرمانی‌سازی", "link": "knowledge-map.html?select=d5"}, {"cat": "psy", "title": "درون‌فکنی", "en": "Introjection", "snippet": "به درون بردن نمادین یک «ابژه» (شخص مهم) یا ویژگی‌های او، چنان‌که مرز میان خود و دیگری کم‌رنگ می‌شود. فرنتسی این مفهوم را مطرح کرد و در عشق‌های عمیق و ", "tags": "فرنتسی (۱۹۰۹)؛ فروید (۱۹۲۳)؛ کلاین", "link": "knowledge-map.html?select=d6"}, {"cat": "lit", "title": "مولانا، مثنوی معنوی", "en": "", "snippet": "«ای برادر تو همان اندیشه‌ای / مابقی تو استخوان و ریشه‌ای» — خوانش تفسیری (سطح B) با برچسب «درون‌فکنی»", "tags": "شعر، شاهد شعری، درون‌فکنی", "link": "knowledge-map.html?select=d6"}, {"cat": "psy", "title": "همانندسازی درون‌فکنده", "en": "Introjective identification", "snippet": "رفتار کردن مطابق تصویری که از دیگری درون خود ساخته‌ایم؛ حتی وقتی آن شخص حضور ندارد.", "tags": "کلاین (۱۹۳۴)", "link": "knowledge-map.html?select=d7"}, {"cat": "lit", "title": "سعدی، گلستان", "en": "", "snippet": "«هر که با بدان نشیند، خود بدان شود.» — خوانش تفسیری (سطح B) با برچسب «همانندسازی درون‌فکنده»", "tags": "شعر، شاهد شعری، همانندسازی درون‌فکنده", "link": "knowledge-map.html?select=d7"}, {"cat": "psy", "title": "همانندسازی فرافکنانه", "en": "Projective identification", "snippet": "بیرون افکندن بخشی از خود در دیگری و سپس واداشتن او به رفتار متناسب با آن؛ برخلاف فرافکنی ساده، دیگری واقعاً «گرفتار» می‌شود.", "tags": "ملانی کلاین (۱۹۴۶)؛ بیون (۱۹۵۵)", "link": "knowledge-map.html?select=d8"}, {"cat": "lit", "title": "مولانا، مثنوی معنوی", "en": "", "snippet": "«این جهان کوه است و فعل ما ندا / سوی ما آید نداها را صدا» — خوانش تفسیری (سطح B) با برچسب «همانندسازی فرافکنانه»", "tags": "شعر، شاهد شعری، همانندسازی فرافکنانه", "link": "knowledge-map.html?select=d8"}, {"cat": "psy", "title": "دوپره‌سازی", "en": "Splitting", "snippet": "دیدن خود و دیگران به‌صورت یکسره خوب یا یکسره بد و ناتوانی در یکپارچه‌کردن ویژگی‌های متضاد در یک تصویر واحد.", "tags": "ملانی کلاین؛ کرنبرگ (۱۹۷۵)", "link": "knowledge-map.html?select=d9"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«ما ز یاران چشم یاری داشتیم / خود غلط بود آن چه ما پنداشتیم» — خوانش تفسیری (سطح B) با برچسب «دوپره‌سازی»", "tags": "شعر، شاهد شعری، دوپره‌سازی", "link": "knowledge-map.html?select=d9"}, {"cat": "psy", "title": "واپس‌روی لیبیدویی", "en": "Libidinal regression", "snippet": "بازگشت انرژی عاطفی به مراحل کودکانهٔ رشد در برابر ناکامی؛ دلبستگی به اشخاص یا شیوه‌های دوران پیشین.", "tags": "فروید (۱۹۱۷)", "link": "knowledge-map.html?select=d10"}, {"cat": "lit", "title": "مولانا، مثنوی معنوی", "en": "", "snippet": "«هر کسی کو دور ماند از اصل خویش / باز جوید روزگار وصل خویش» — خوانش تفسیری (سطح B) با برچسب «واپس‌روی لیبیدویی»", "tags": "شعر، شاهد شعری، واپس‌روی لیبیدویی", "link": "knowledge-map.html?select=d10"}, {"cat": "psy", "title": "پرخاشگری پنهان", "en": "Passive aggression", "snippet": "بیان غیرمستقیم پرخاشگری از راه تأخیر، فراموشی، ناکارآمدی عمدی یا شکایت‌های پی‌درپی، بی‌آن‌که خشم مستقیم اعلام شود.", "tags": "ویلانت (۱۹۷۷)؛ DSM-IV (۱۹۹۴)", "link": "knowledge-map.html?select=d11"}, {"cat": "psy", "title": "از منفعل به فعال", "en": "Turning passive into active", "snippet": "تبدیل نقش انفعالیِ «آزاردیده» به نقش فعال، گاه با بازی‌کردن نقش آزاردهنده، تا حس کنترل بازگردد.", "tags": "فروید (۱۹۲۰)؛ آنا فروید (۱۹۳۶)", "link": "knowledge-map.html?select=d12"}, {"cat": "psy", "title": "فرافکنی", "en": "Projection", "snippet": "نسبت دادن ناخودآگاه امیال، احساسات یا ویژگی‌های ناپذیرفتنیِ خود به دیگری. فرد آن‌چه را در درون تاب نمی‌آورد «بیرون» می‌گذارد و سپس در دیگری با آن می‌ج", "tags": "فروید (۱۸۹۵، ۱۹۱۱)؛ ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d13"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«تو خود حجاب خودی حافظ از میان برخیز» — خوانش تفسیری (سطح B) با برچسب «فرافکنی»", "tags": "شعر، شاهد شعری، فرافکنی", "link": "knowledge-map.html?select=d13"}, {"cat": "psy", "title": "سرزنش فرافکنانه", "en": "Projective blame", "snippet": "سرزنش دیگران به‌جای پذیرش خطا، با نسبت دادن نیت بد به آنان.", "tags": "ویلانت (۱۹۷۷)؛ پری (۱۹۹۰)", "link": "knowledge-map.html?select=d14"}, {"cat": "psy", "title": "همانندسازی با خواسته‌های والدین", "en": "Identification with parental demands", "snippet": "جذب انتظارات والدین به‌عنوان بخشی از هویت خود برای حفظ دلبستگی؛ پایهٔ شکل‌گیری «فراخود» در نظریهٔ فروید.", "tags": "فروید (۱۹۲۳، مفهوم فراخود)", "link": "knowledge-map.html?select=d15"}, {"cat": "psy", "title": "همانندسازی با پرخاشگر", "en": "Identification with the aggressor", "snippet": "همانند شدن با کسی که آسیب زده تا از ترس نجات یابیم و قدرت کسب کنیم.", "tags": "آنا فروید (۱۹۳۶)", "link": "knowledge-map.html?select=d16"}, {"cat": "psy", "title": "همانندسازی با الگوی آرمانی", "en": "Identification with the ideal object", "snippet": "جذب ویژگی‌های یک الگوی آرمانی به خود برای تقویت عزت نفس؛ در شکل سازنده‌اش راهی برای رشد است.", "tags": "فروید (۱۹۲۱)", "link": "knowledge-map.html?select=d17"}, {"cat": "lit", "title": "عطار، منطق‌الطیر", "en": "", "snippet": "«هفت شهر عشق را عطار گشت / ما هنوز اندر خم یک کوچه‌ایم» — خوانش تفسیری (سطح B) با برچسب «همانندسازی با الگوی آرمانی»", "tags": "شعر، شاهد شعری، همانندسازی با الگوی آرمانی", "link": "knowledge-map.html?select=d17"}, {"cat": "psy", "title": "همانندسازی با قربانی", "en": "Identification with the victim", "snippet": "خود را در نقش قربانی دیدن برای توجیه رنج یا فرار از مسئولیت؛ گاه بر پایهٔ همدلی با فردی آسیب‌دیده.", "tags": "ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d18"}, {"cat": "psy", "title": "جبران نواقص و کمبودها", "en": "Compensation", "snippet": "کوشش برای پر کردن کمبود واقعی یا خیالی از راه دستاورد یا توانایی دیگر؛ آدلر آن را محرک اصلی رشد می‌دانست.", "tags": "آدلر (۱۹۰۷)", "link": "knowledge-map.html?select=d19"}, {"cat": "lit", "title": "ضرب‌المثل فارسی", "en": "", "snippet": "«کلاغ خواست راه رفتن کبک را یاد بگیرد، راه رفتن خودش را هم فراموش کرد.» — خوانش تفسیری (سطح B) با برچسب «جبران نواقص و کمبودها»", "tags": "شعر، شاهد شعری، جبران نواقص و کمبودها", "link": "knowledge-map.html?select=d19"}, {"cat": "psy", "title": "تجزیه", "en": "Dissociation", "snippet": "جدا شدن موقت از احساس، حافظه یا هویت خود در برابر تجربهٔ بسیار دردناک.", "tags": "ژانه (۱۸۸۹)؛ فروید (۱۸۹۴)؛ DSM-IV", "link": "knowledge-map.html?select=d20"}, {"cat": "psy", "title": "نمایشی‌سازی", "en": "Dramatization", "snippet": "اغراق در احساس و رفتار برای جلب توجه و پنهان‌کردن ناامنی درونی.", "tags": "ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d21"}, {"cat": "psy", "title": "واپس‌روی ایگو", "en": "Ego regression", "snippet": "بازگشت به شیوه‌های کودکانهٔ تفکر و عمل در برابر فشار؛ تصمیم‌گیری و داوری به دیگران سپرده می‌شود.", "tags": "فروید (۱۹۰۰)؛ ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d22"}, {"cat": "psy", "title": "واپس‌روی توپوگرافیک", "en": "Topographic regression", "snippet": "بازگشت از تفکر آگاهانه و منطقی (فرایند ثانویه) به لایه‌های ناخودآگاه و تصویری ذهن (فرایند اولیه) در برابر تعارض.", "tags": "فروید (۱۹۰۰، تعبیر خواب)", "link": "knowledge-map.html?select=d23"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«دوش دیدم که ملایک در میخانه زدند / گل آدم بسرشتند و به پیمانه زدند» — خوانش تفسیری (سطح B) با برچسب «واپس‌روی توپوگرافیک»", "tags": "شعر، شاهد شعری، واپس‌روی توپوگرافیک", "link": "knowledge-map.html?select=d23"}, {"cat": "psy", "title": "فراموشی", "en": "Forgetting", "snippet": "فراموش کردن خاطره یا وظیفه‌ای ناخوشایند برای پرهیز از اضطراب آن.", "tags": "فروید (۱۹۰۱، روان‌کاوی زندگی روزمره)", "link": "knowledge-map.html?select=d24"}, {"cat": "psy", "title": "عزل عاطفه", "en": "Isolation of affect", "snippet": "جدا کردن احساس از افکار یا رویداد مرتبط با آن، چنان‌که فرد واقعیت را می‌داند اما احساسش را تجربه نمی‌کند.", "tags": "فروید (۱۹۲۶)؛ آنا فروید (۱۹۳۶)", "link": "knowledge-map.html?select=d25"}, {"cat": "lit", "title": "خیام", "en": "", "snippet": "«این کوزه چو من عاشق زاری بوده است / در بند سر زلف نگاری بوده‌ست» — خوانش تفسیری (سطح B) با برچسب «عزل عاطفه»", "tags": "شعر، شاهد شعری، عزل عاطفه", "link": "knowledge-map.html?select=d25"}, {"cat": "psy", "title": "سرکوب", "en": "Repression", "snippet": "فرستادن افکار، امیال یا خاطرات ناپذیرفتنی به لایهٔ ناخودآگاه تا از آگاهی خارج شوند؛ بنیادی‌ترین دفاع در نظریهٔ فروید.", "tags": "فروید (۱۸۹۵، ۱۹۱۵)", "link": "knowledge-map.html?select=d26"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«دل می‌رود ز دستم صاحب‌دلان خدا را / دردا که راز پنهان خواهد شد آشکارا» — خوانش تفسیری (سطح B) با برچسب «سرکوب»", "tags": "شعر، شاهد شعری، سرکوب", "link": "knowledge-map.html?select=d26"}, {"cat": "psy", "title": "جابه‌جایی", "en": "Displacement", "snippet": "تغییر هدف احساس یا انگیزه از هدف اصلی (و خطرناک) به هدفی بی‌خطرتر یا قابل‌پذیرش‌تر.", "tags": "فروید (۱۹۰۰)", "link": "knowledge-map.html?select=d27"}, {"cat": "lit", "title": "باباطاهر", "en": "", "snippet": "«ز دست دیده و دل هر دو فریاد / که هر چه دیده بیند دل کند یاد / بسازم خنجری نیشش ز فولاد / زنم بر» — خوانش تفسیری (سطح B) با برچسب «جابه‌جایی»", "tags": "شعر، شاهد شعری، جابه‌جایی", "link": "knowledge-map.html?select=d27"}, {"cat": "psy", "title": "تشکیل واکنش وارونه", "en": "Reaction formation", "snippet": "نمایش رفتار یا احساسی درست در نقطهٔ مقابلِ میلِ واقعی، برای پنهان‌کردن آن؛ اغراق در فضیلت.", "tags": "فروید (۱۹۰۸)؛ آنا فروید (۱۹۳۶)", "link": "knowledge-map.html?select=d28"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«زاهد ظاهرپرست از حال ما آگاه نیست / در حق ما هر چه گوید جای هیچ اکراه نیست» — خوانش تفسیری (سطح B) با برچسب «تشکیل واکنش وارونه»", "tags": "شعر، شاهد شعری، تشکیل واکنش وارونه", "link": "knowledge-map.html?select=d28"}, {"cat": "psy", "title": "بیرون‌ریزی عملی", "en": "Acting out", "snippet": "بیان تنش درونی با عمل، به‌جای سخن؛ فرد به‌جای احساس‌کردنِ احساس، آن را «اجرا» می‌کند.", "tags": "فروید (۱۹۱۴)؛ ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d29"}, {"cat": "psy", "title": "ضدّهراس", "en": "Counterphobic", "snippet": "مواجههٔ آگاهانه با ترس برای کسب قدرت بر آن؛ گاه از راه جست‌وجوی همان موقعیتی که می‌ترساند.", "tags": "رادو (۱۹۳۲)؛ ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d30"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«بیا تا گل برافشانیم و می در ساغر اندازیم / فلک را سقف بشکافیم و طرحی نو دراندازیم» — خوانش تفسیری (سطح B) با برچسب «ضدّهراس»", "tags": "شعر، شاهد شعری، ضدّهراس", "link": "knowledge-map.html?select=d30"}, {"cat": "psy", "title": "زهد دفاعی (احتشام)", "en": "Asceticism", "snippet": "فرار از لذت‌های دنیوی برای مقابله با اضطراب یا احساس گناه؛ ترکِ لذت به‌عنوان سپر.", "tags": "آنا فروید (۱۹۳۶)", "link": "knowledge-map.html?select=d31"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«ساکنان حرم ستر و عفاف ملکوت / با من راه‌نشین بادهٔ مستانه زدند» — خوانش تفسیری (سطح B) با برچسب «زهد دفاعی (احتشام)»", "tags": "شعر، شاهد شعری، زهد دفاعی (احتشام)", "link": "knowledge-map.html?select=d31"}, {"cat": "psy", "title": "کودک‌نگری", "en": "Infantilism", "snippet": "پذیرش نقش کودکانه و گریز از مسئولیت بزرگسالی؛ انتظار اینکه دیگران «حمایت» کنند.", "tags": "ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d32"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«گفتم غم تو دارم گفتا غمت سر آید / گفتم که ماه من شو گفتا اگر برآید» — خوانش تفسیری (سطح B) با برچسب «کودک‌نگری»", "tags": "شعر، شاهد شعری، کودک‌نگری", "link": "knowledge-map.html?select=d32"}, {"cat": "psy", "title": "انکار وجودی", "en": "Existential denial", "snippet": "انکار واقعیت مرگ، پیری و محدودیت‌های وجودی برای گریز از اضطراب مرگ.", "tags": "یالوم (۱۹۸۰)", "link": "knowledge-map.html?select=d33"}, {"cat": "lit", "title": "خیام", "en": "", "snippet": "«این قافله عمر عجب می‌گذرد / دریاب دمی که با طرب می‌گذرد» — خوانش تفسیری (سطح B) با برچسب «انکار وجودی»", "tags": "شعر، شاهد شعری، انکار وجودی", "link": "knowledge-map.html?select=d33"}, {"cat": "psy", "title": "توجه گزینشی", "en": "Selective attention", "snippet": "توجه به بخش‌های دلپذیر و نادیده‌گرفتن بخش‌های تهدیدکنندهٔ واقعیت.", "tags": "ویلانت (۱۹۷۷)؛ ادیر (۱۹۶۱)", "link": "knowledge-map.html?select=d34"}, {"cat": "psy", "title": "توجیه", "en": "Rationalization", "snippet": "ساختن دلیل منطقی‌نما برای پذیرش ناکامی یا رفتار ناپذیرفتنی، تا «خود» در امان بماند.", "tags": "جونز (۱۹۰۸)؛ آنا فروید (۱۹۳۶)", "link": "knowledge-map.html?select=d35"}, {"cat": "psy", "title": "الگوسازی", "en": "Modeling", "snippet": "تقلید از رفتار دیگران برای حفظ دلبستگی یا امنیت؛ در شکل سازنده‌اش پایهٔ یادگیری اجتماعی است.", "tags": "بندورا (۱۹۷۷)", "link": "knowledge-map.html?select=d36"}, {"cat": "psy", "title": "عقلانی‌سازی", "en": "Intellectualization", "snippet": "فاصله‌گرفتن از احساس با پرداختن به جنبهٔ انتزاعی و فکریِ یک موقعیت دردناک.", "tags": "آنا فروید (۱۹۳۶)", "link": "knowledge-map.html?select=d37"}, {"cat": "lit", "title": "خیام", "en": "", "snippet": "«اسرار ازل را نه تو دانی و نه من / وین حرف معما نه تو خوانی و نه من / هست از پس پرده گفتگوی من و» — خوانش تفسیری (سطح B) با برچسب «عقلانی‌سازی»", "tags": "شعر، شاهد شعری، عقلانی‌سازی", "link": "knowledge-map.html?select=d37"}, {"cat": "psy", "title": "گوشه‌گیری اجتماعی", "en": "Social isolation", "snippet": "گریز از تماس‌های اجتماعی برای حفظ امنیت روانی؛ گاهی در قالب «تنها بودنِ ترجیحی».", "tags": "ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d38"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«غلام همت آنم که زیر چرخ کبود / ز هر چه رنگ تعلق پذیرد آزادست» — خوانش تفسیری (سطح B) با برچسب «گوشه‌گیری اجتماعی»", "tags": "شعر، شاهد شعری، گوشه‌گیری اجتماعی", "link": "knowledge-map.html?select=d38"}, {"cat": "psy", "title": "بزرگ‌نمایی و فاجعه‌سازی", "en": "Catastrophizing", "snippet": "دیدن یک رویداد کوچک به‌عنوان فاجعه‌ای بزرگ، برای جلب توجه یا آماده‌شدن برای بدترین حالت.", "tags": "بک (۱۹۷۶)؛ ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d39"}, {"cat": "psy", "title": "پیش‌بینی", "en": "Anticipation", "snippet": "پیش‌بینی واقع‌بینانهٔ پیامدها و آمادگی درونی برای آن‌ها؛ چهرهٔ بالغِ نگرانی.", "tags": "ویلانت (۱۹۷۷)؛ DSM-IV (۱۹۹۴)", "link": "knowledge-map.html?select=d40"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«یوسف گمگشته بازآید به کنعان غم مخور / کلبهٔ احزان شود روزی گلستان غم مخور» — خوانش تفسیری (سطح B) با برچسب «پیش‌بینی»", "tags": "شعر، شاهد شعری، پیش‌بینی", "link": "knowledge-map.html?select=d40"}, {"cat": "psy", "title": "والایش", "en": "Sublimation", "snippet": "تبدیل امیال ناپذیرفتنی به رفتارها و آثاری سازنده و ارزشمند؛ نمونهٔ کامل دفاع بالغ.", "tags": "فروید (۱۹۰۵، ۱۹۱۵)", "link": "knowledge-map.html?select=d41"}, {"cat": "lit", "title": "مولانا، مثنوی معنوی", "en": "", "snippet": "«بشنو این نی چون شکایت می‌کند / از جدایی‌ها حکایت می‌کند» — خوانش تفسیری (سطح B) با برچسب «والایش»", "tags": "شعر، شاهد شعری، والایش", "link": "knowledge-map.html?select=d41"}, {"cat": "psy", "title": "شوخ‌طبعی", "en": "Humor", "snippet": "استفاده از طنز برای مقابله با استرس یا درد، بدون انکارِ آن؛ خندیدن به خود و وضعیت.", "tags": "فروید (۱۹۲۷)؛ ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d42"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«صلاح کار کجا و من خراب کجا / ببین تفاوت ره کز کجاست تا به کجا» — خوانش تفسیری (سطح B) با برچسب «شوخ‌طبعی»", "tags": "شعر، شاهد شعری، شوخ‌طبعی", "link": "knowledge-map.html?select=d42"}, {"cat": "psy", "title": "فرونشانی آگاهانه", "en": "Conscious suppression", "snippet": "کنار گذاشتن آگاهانه و موقتِ افکار یا احساسی برای پرداختن به آن‌ها در زمان مناسب؛ برخلاف سرکوب، ارادی است.", "tags": "ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d43"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«رسید مژده که ایام غم نخواهد ماند / چنان نماند چنین نیز هم نخواهد ماند» — خوانش تفسیری (سطح B) با برچسب «فرونشانی آگاهانه»", "tags": "شعر، شاهد شعری، فرونشانی آگاهانه", "link": "knowledge-map.html?select=d43"}, {"cat": "psy", "title": "پیوندجویی (یاری‌خواهی)", "en": "Affiliation", "snippet": "طلب کمک یا حمایت از دیگران برای مدیریت استرس؛ به رسمیت شناختن نیاز به همراه.", "tags": "ویلانت (۱۹۷۷)؛ DSM-IV (۱۹۹۴)", "link": "knowledge-map.html?select=d44"}, {"cat": "lit", "title": "حافظ", "en": "", "snippet": "«درخت دوستی بنشان که کام دل به بار آرد / نهال دشمنی برکن که رنج بی‌شمار آرد» — خوانش تفسیری (سطح B) با برچسب «پیوندجویی (یاری‌خواهی)»", "tags": "شعر، شاهد شعری، پیوندجویی (یاری‌خواهی)", "link": "knowledge-map.html?select=d44"}, {"cat": "psy", "title": "خودمشاهده‌گری", "en": "Self-observation", "snippet": "نگاه کردن آگاهانه و بی‌داوری به افکار، احساس‌ها و انگیزه‌های خود؛ فاصله‌گرفتن سالم از تجربه.", "tags": "فروید (۱۹۱۴)؛ ویلانت (۱۹۷۷)", "link": "knowledge-map.html?select=d45"}, {"cat": "lit", "title": "سعدی، گلستان", "en": "", "snippet": "«توانا بود هر که دانا بود / ز دانش دل پیر برنا بود» — خوانش تفسیری (سطح B) با برچسب «خودمشاهده‌گری»", "tags": "شعر، شاهد شعری، خودمشاهده‌گری", "link": "knowledge-map.html?select=d45"}, {"cat": "psy", "title": "حضور در لحظه", "en": "Mindfulness", "snippet": "توجه آگاهانه و بی‌قضاوت به تجربهٔ کنون، بدون گریز یا چنگ‌زدن.", "tags": "کابات-زین (۱۹۹۰)؛ الحاقی به فهرست بالغ‌ها", "link": "knowledge-map.html?select=d46"}, {"cat": "lit", "title": "مولانا، مثنوی معنوی", "en": "", "snippet": "«آب کم جو تشنگی آور به دست / تا بجوشد آب از بالا و پست» — خوانش تفسیری (سطح B) با برچسب «حضور در لحظه»", "tags": "شعر، شاهد شعری، حضور در لحظه", "link": "knowledge-map.html?select=d46"}, {"cat": "psy", "title": "تمرکز", "en": "Focus / Flow", "snippet": "جمع‌کردن توجه بر یک هدف معنادار؛ تجربهٔ «غرقگی» که استرس را به چالش بدل می‌کند.", "tags": "چیکسنت‌میهای (۱۹۹۰)؛ الحاقی به فهرست بالغ‌ها", "link": "knowledge-map.html?select=d47"}, {"cat": "lit", "title": "سعدی", "en": "", "snippet": "«ای پسر هرگه نیاید به کارت / پیشه‌ای پیش گیر از صد چیز یکیست» — خوانش تفسیری (سطح B) با برچسب «تمرکز»", "tags": "شعر، شاهد شعری، تمرکز", "link": "knowledge-map.html?select=d47"}, {"cat": "lit", "title": "حافظ", "en": "poet", "snippet": "منبع ادبیِ شاهدهای شعری این دانشنامه (خوانش تفسیری — سطح B)", "tags": "شاعر، ادبیات، شعر فارسی", "link": "index.html#close-reading"}, {"cat": "lit", "title": "مولانا", "en": "poet", "snippet": "منبع ادبیِ شاهدهای شعری این دانشنامه (خوانش تفسیری — سطح B)", "tags": "شاعر، ادبیات، شعر فارسی", "link": "index.html#close-reading"}, {"cat": "lit", "title": "سعدی", "en": "poet", "snippet": "منبع ادبیِ شاهدهای شعری این دانشنامه (خوانش تفسیری — سطح B)", "tags": "شاعر، ادبیات، شعر فارسی", "link": "index.html#close-reading"}, {"cat": "lit", "title": "خیام", "en": "poet", "snippet": "منبع ادبیِ شاهدهای شعری این دانشنامه (خوانش تفسیری — سطح B)", "tags": "شاعر، ادبیات، شعر فارسی", "link": "index.html#close-reading"}, {"cat": "lit", "title": "عطار", "en": "poet", "snippet": "منبع ادبیِ شاهدهای شعری این دانشنامه (خوانش تفسیری — سطح B)", "tags": "شاعر، ادبیات، شعر فارسی", "link": "index.html#close-reading"}, {"cat": "lit", "title": "باباطاهر", "en": "poet", "snippet": "منبع ادبیِ شاهدهای شعری این دانشنامه (خوانش تفسیری — سطح B)", "tags": "شاعر، ادبیات، شعر فارسی", "link": "index.html#close-reading"}, {"cat": "lit", "title": "ضرب‌المثل", "en": "poet", "snippet": "منبع ادبیِ شاهدهای شعری این دانشنامه (خوانش تفسیری — سطح B)", "tags": "شاعر، ادبیات، شعر فارسی", "link": "index.html#close-reading"}, {"cat": "phil", "title": "۱. رنج انسان و معنا", "en": "philosophy & meaning", "snippet": "پرسش: اگر رنج ناگزیر است، چگونه با آن زندگی کنیم؟ — یالوم، فرانکل", "tags": "رنج، معنا، یالوم، فرانکل، اگزیستانسیالیسم", "link": "philosophy.html#t1"}, {"cat": "phil", "title": "۲. شرم و گناه", "en": "philosophy & meaning", "snippet": "«زاهد ظاهرپرست» و تشکیل واکنش وارونه — فروید ۱۹۱۷، آنا فروید ۱۹۳۶", "tags": "شرم، گناه، حافظ، زاهد، ریا", "link": "philosophy.html#t2"}, {"cat": "phil", "title": "۳. آزادی و مسئولیت", "en": "philosophy & meaning", "snippet": "«آب کم جو تشنگی آور به دست» — فرانکل (۱۹۴۶)، یالوم", "tags": "آزادی، مسئولیت، فرانکل، مولانا، انتخاب", "link": "philosophy.html#t3"}, {"cat": "phil", "title": "۴. عشق و دلبستگی", "en": "philosophy & meaning", "snippet": "«مرده بدم زنده شدم» و آرمانی‌سازی — بالبی (۱۹۶۹)، کوهوت، کرنبرگ", "tags": "عشق، دلبستگی، بالبی، آرمانی‌سازی، مولانا", "link": "philosophy.html#t4"}, {"cat": "phil", "title": "۵. فقدان و سوگواری", "en": "philosophy & meaning", "snippet": "«رسید مژده که ایام غم نخواهد ماند» — فروید «سوگ و ماتم» (۱۹۱۷)", "tags": "فقدان، سوگواری، حافظ، غم، ماتم", "link": "philosophy.html#t5"}, {"cat": "phil", "title": "۶. خودشناسی", "en": "philosophy & meaning", "snippet": "«توانا بود هر که دانا بود» — سقراط، فروید ۱۹۱۴، ویلانت", "tags": "خودشناسی، سقراط، سعدی، خودآگاهی", "link": "philosophy.html#t6"}, {"cat": "page", "title": "روش‌شناسی پژوهش", "en": "methodology", "snippet": "چارچوب A/B/C، گردش‌کار بازبینی، محدودیت‌های خوانش روان‌کاوانهٔ شعر", "tags": "روش شناسی، متدولوژی، سطح a b c، اعتبار", "link": "methodology.html"}, {"cat": "page", "title": "آزمایشگاه یادگیری", "en": "learning laboratory", "snippet": "سه تمرین تعاملی با بازخورد توضیحی: شناسایی دفاع، تمایز مفاهیم، خوانش نزدیک", "tags": "آزمایشگاه، تمرین، آزمون، کوییز", "link": "lab.html"}, {"cat": "page", "title": "نقشهٔ دانش", "en": "knowledge map", "snippet": "گراف تعاملیِ ۷۱ گره و ۹۸ پیوند: دفاع‌ها ↔ نظریه‌پردازان ↔ شعر", "tags": "نقشه، گراف، ارتباطات، گره", "link": "knowledge-map.html"}, {"cat": "page", "title": "کتابخانهٔ منابع", "en": "sources", "snippet": "منابع علمی و ادبی: فروید، ویلانت، DSM-IV-TR پیوست B، چاپ‌های مرجع دیوان‌ها", "tags": "منابع، کتابشناسی، مراجع، کتابخانه", "link": "index.html#sources"}, {"cat": "page", "title": "کتابخانهٔ دفاع‌ها", "en": "defense library", "snippet": "۴۷ کارت سازوکار دفاعی با سطح، منبع و شاهد شعری", "tags": "دانشنامه، کارت، دفاع، سازوکار", "link": "index.html#library"}]</script>
+<script>
+(function(){
+  "use strict";
+  var DATA = JSON.parse(document.getElementById('search-index').textContent);
+  var qInput = document.getElementById('q');
+  var results = document.getElementById('results');
+  var count = document.getElementById('count');
+  var chips = [...document.querySelectorAll('.chip')];
+  var activeFilter = 'all';
+
+  // فارسی‌آگاه: یکسان‌سازی نویسه‌های عربی/فارسی و حذف نیم‌فاصله و تشدید
+  function norm(s){
+    return String(s||'').toLowerCase()
+      .replace(/[يى]/g,'ی')
+      .replace(/ك/g,'ک')
+      .replace(/ة/g,'ه')
+      .replace(/[\u064B-\u0652\u0670]/g,'')   // تشدید، حرکات
+      .replace(/[\u0640]/g,'')                // تطویل
+      .replace(/\u200c/g,' ')                 // نیم‌فاصله → فاصله
+      .replace(/[\u2013\u2014-]/g,' ')
+      .replace(/\s+/g,' ').trim();
+  }
+  DATA.forEach(function(e){ e._n = norm([e.title, e.en, e.snippet, e.tags].join(' ')); });
+
+  function esc(s){ return String(s||'').replace(/[&<>"]/g, function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function highlight(text, q){
+    if(!q) return esc(text);
+    var nt = norm(text), nq = norm(q);
+    var i = nt.indexOf(nq);
+    if(i < 0 || !nq) return esc(text);
+    // نگاشت تقریبی: فقط اگر طول‌ها برابرند برجسته کن
+    if(nt.length === text.length){
+      return esc(text.slice(0,i)) + '<mark>' + esc(text.slice(i, i+nq.length)) + '</mark>' + esc(text.slice(i+nq.length));
+    }
+    return esc(text);
+  }
+  var BADGE = {psy:['روان‌شناسی','b-psy'], lit:['ادبیات','b-lit'], phil:['فلسفه و معنا','b-phil'], page:['صفحه','b-page']};
+
+  function render(){
+    var q = qInput.value;
+    var nq = norm(q);
+    var filtered = DATA.filter(function(e){
+      if(activeFilter !== 'all' && e.cat !== activeFilter) return false;
+      if(!nq) return true;
+      return e._n.indexOf(nq) !== -1;
+    });
+    count.textContent = filtered.length + ' نتیجه' + (activeFilter!=='all' ? ' در این دسته' : '') + (nq ? ' برای «' + esc(q) + '»' : '');
+    if(!filtered.length){
+      results.innerHTML = '<div class="empty"><b>چیزی پیدا نشد.</b><br>املا را با «ی» و «ک» فارسی بنویسید یا عبارت کوتاه‌تری امتحان کنید.</div>';
+      return;
+    }
+    results.innerHTML = filtered.slice(0, 60).map(function(e){
+      var b = BADGE[e.cat] || BADGE.page;
+      return '<a class="res" href="' + esc(e.link) + '">' +
+        '<span class="badge ' + b[1] + '">' + b[0] + '</span>' +
+        '<span>' +
+          '<h2>' + highlight(e.title, q) + '</h2>' +
+          (e.en ? '<span class="en">' + esc(e.en) + '</span>' : '') +
+          '<p>' + highlight(e.snippet, q) + '</p>' +
+          '<span class="go">مشاهده ←</span>' +
+        '</span></a>';
+    }).join('');
+  }
+  chips.forEach(function(c){ c.addEventListener('click', function(){
+    activeFilter = c.dataset.f;
+    chips.forEach(function(x){ x.setAttribute('aria-pressed', String(x===c)); });
+    render();
+  });});
+  qInput.addEventListener('input', render);
+  document.getElementById('clear').addEventListener('click', function(){ qInput.value=''; qInput.focus(); render(); });
+  render();
+})();
+</script>
+</body>
+</html>

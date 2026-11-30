@@ -19,7 +19,7 @@
 @font-face{font-family:"Vazirmatn";src:url("fonts/vazirmatn.ttf") format("truetype");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Estedad";src:url("fonts/estedad.ttf") format("truetype");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Noto Naskh Arabic";src:url("fonts/notonaskh.ttf") format("truetype");font-weight:400 700;font-display:swap}
-:root{--forest:#263F35;--deep:#1B2F27;--cream:#E8E0CD;--card:#FFFDF4;--earth:#A87952;--sage:#A6AD8B;--rose:#B9A0A0;--gold:#D5AE62;--gold-deep:#8A6522;--ink:#232E26;--muted:#5A665C;--line:#D8CFB8;--mature:#2E5D43;--neurotic:#8A6522;--immature:#A63F1F;--narcissistic:#3A5B86;--steel:#3A5B86}
+:root{--forest:#263D32;--deep:#1C2B24;--cream:#F5EBD8;--card:#FFFDF2;--earth:#A87952;--sage:#A6AD8B;--sage-soft:#E6EDE5;--rose:#B9A0A0;--gold:#D5AE62;--gold-brand:#B18A51;--gold-deep:#8A6522;--burgundy:#78464A;--charcoal:#30332F;--ink:#2A322B;--muted:#55614F;--line:#DCD3BE;--mature:#2E5D43;--neurotic:#8A6522;--immature:#A63F1F;--narcissistic:#3A5B86;--steel:#3A5B86}
 *{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:"Vazirmatn","Estedad",Tahoma,system-ui,sans-serif;line-height:1.9}
 .wrap{max-width:1440px;margin:0 auto;padding:0 16px}
@@ -99,9 +99,11 @@ footer a{color:var(--gold);text-decoration:none}
     </a>
     <nav aria-label="ناوبری اصلی">
       <a href="index.html">خانه</a>
+      <a href="index.html#library">دانشنامه</a>
       <a href="knowledge-map.html" aria-current="page">نقشهٔ دانش</a>
+      <a href="lab.html">آزمایشگاه</a>
+      <a href="philosophy.html">فلسفه و معنا</a>
       <a href="methodology.html">روش‌شناسی</a>
-      <a href="index.html#sources">منابع</a>
     </nav>
   </div>
 </header>
@@ -421,6 +423,11 @@ document.getElementById('q').addEventListener('input', applyFilters);
 document.getElementById('relInterpretive').addEventListener('change', applyFilters);
 document.getElementById('relTheoretical').addEventListener('change', applyFilters);
 applyFilters();
+// deep-link: ?select=<node-id> (used by search results)
+try{
+  const pre = new URLSearchParams(location.search).get('select');
+  if(pre && nodeById[pre]){ select(pre); }
+}catch(_){}
 })();
 </script>
 </body>
